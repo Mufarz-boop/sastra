@@ -1187,7 +1187,13 @@
     { jenis: 'Sanskerta', kata: 'nayanikā', maha: 'M-003', upa: 'M-003-U01', kelas: 'Nomina', makna: 'mata yang indah; anak mata', gender: 'Feminim'},
     { jenis: 'Sanskerta', kata: 'adhikāra', maha: 'M-006', upa: 'M-006-U07', kelas: 'Nomina', makna: 'wewenang; kekuasaan; hak', gender: 'Maskulin'},
     { jenis: 'Sanskerta', kata: 'cakravāla', maha: 'M-001', upa: 'M-001-U01', kelas: 'Nomina', makna: 'lingkaran; lingkar cakrawala', gender: 'Netral'},
-    
+    { jenis: 'Sanskerta', kata: 'amṛta', maha: 'M-020', upa: 'M-020-U01', kelas: 'Nomina', makna: 'keabadian; tak mati; minuman keabadian', gender: 'Netral'},
+    { jenis: 'Sanskerta', kata: 'upekṣā', maha: 'M-005', upa: 'M-005-U07', kelas: 'Nomina', makna: 'ketenangan batin; sikap tidak berpihak', gender: 'Feminim'},
+    { jenis: 'Sanskerta', kata: 'abhinaya', maha: 'M-011', upa: 'M-011-U04', kelas: 'Nomina', makna: 'peragaan; ekspresi peran', gender: 'Maskulin'},
+    { jenis: 'Sanskerta', kata: 'akṣama', maha: 'M-018', upa: 'M-018-U07', kelas: 'Adjektiva', makna: 'tidak sabar; tidak mampu', gender: 'Netral'},
+    { jenis: 'Sanskerta', kata: 'nandikara', maha: 'M-005', upa: 'M-005-U01', kelas: 'Adjektiva', makna: 'pembuat kegembiraan', gender: 'Netral'},
+    { jenis: 'Sanskerta', kata: 'saṃdhyā', maha: 'M-013', upa: 'M-013-U02', kelas: 'Nomina', makna: 'senja; waktu peralihan', gender: 'Feminim'},
+
     { jenis: 'Diksi', kata: 'adagium', makna: 'peribahasa; pepatah', kelas: 'Nomina', gender: 'Netral', asal: 'Latin'},
     { jenis: 'Diksi', kata: 'hikmah', makna: 'kebijaksanaan; makna yang dalam', kelas: 'Nomina', gender: 'Netral', asal: 'Arab'},
     { jenis: 'Diksi', kata: 'biola', makna: 'alat musik gesek berdawai empat', kelas: 'Nomina', gender: 'Netral', asal: 'Portugis'},
@@ -2192,6 +2198,19 @@
     { jenis: 'Diksi', kata: 'niskala', makna: 'tidak berwujud; gaib; bersifat abstrak', kelas: 'Adjektiva', gender: 'Netral', asal: 'Sanskerta'},
     { jenis: 'Diksi', kata: 'swastamita', makna: 'matahari terbenam; senja', kelas: 'Nomina', gender: 'Netral', asal: 'Sanskerta'},
     { jenis: 'Diksi', kata: 'Sasmita', makna: 'isyarat; tanda; petunjuk', kelas: 'Nomina', gender: 'Netral', asal: 'Jawa'},
+    { jenis: 'Diksi', kata: 'dirgantara', makna: 'angkasa; ruang udara', kelas: 'Nomina', gender: 'Netral', asal: 'Sanskerta'},
+    { jenis: 'Diksi', kata: 'amerta', makna: 'abadi; tak berkesudahan', kelas: 'Adjektiva', gender: 'Netral', asal: 'Sanskerta'},
+    { jenis: 'Diksi', kata: 'metafora', makna: 'kiasan; ungkapan perbandingan tanpa kata pembanding', kelas: 'Nomina', gender: 'Netral', asal: 'Yunani'},
+    { jenis: 'Diksi', kata: 'fana', makna: 'tidak kekal; sementara', kelas: 'Nomina', gender: 'Netral', asal: 'Arab'},
+    { jenis: 'Diksi', kata: 'amorfati', makna: 'cinta pada takdir', kelas: 'Nomina', gender: 'Netral', asal: 'Latin'},
+    { jenis: 'Diksi', kata: 'bumantara', makna: 'angkasa; langit', kelas: 'Nomina', gender: 'Netral', asal: 'Sanskerta (via Jawa Kuno)'},
+    { jenis: 'Diksi', kata: 'sandykala', makna: 'cahaya merah saat senja', kelas: 'Nomina', gender: 'Netral', asal: 'Sanskerta'},
+    { jenis: 'Diksi', kata: 'asmaraloka', makna: 'dunia cinta kasih', kelas: 'Nomina', gender: 'Netral', asal: 'Sanskerta'},
+    { jenis: 'Diksi', kata: 'dikara', makna: 'indah; mulia', kelas: 'Adjektiva', gender: 'Netral', asal: 'Belum pasti'},
+    { jenis: 'Diksi', kata: 'ugahari', makna: 'sedang; secukupnya; tidak berlebihan', kelas: 'Adjektiva', gender: 'Netral', asal: 'Belum pasti'},
+    { jenis: 'Diksi', kata: 'bianglala', makna: 'pelangi', kelas: 'Nomina', gender: 'Netral', asal: 'Melayu'},
+    { jenis: 'Diksi', kata: 'lengkara', makna: 'mustahil; tidak mungkin ada', kelas: 'Adjektiva', gender: 'Netral', asal: 'Melayu'},
+
   ];
 
     var $ = function (id) { return document.getElementById(id); };
