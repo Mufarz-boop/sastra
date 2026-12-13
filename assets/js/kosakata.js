@@ -1185,6 +1185,8 @@
     { jenis: 'Sanskerta', kata: 'chala', maha: 'M-004', upa: 'M-004-U03', kelas: 'Nomina', makna: 'tipu daya; sophisme', gender: 'Netral'},
     { jenis: 'Sanskerta', kata: 'mugdha', maha: 'M-018', upa: 'M-018-U07', kelas: 'Adjektiva', makna: 'terpesona; polos; menawan', gender: 'Netral'},
     { jenis: 'Sanskerta', kata: 'nayanikā', maha: 'M-003', upa: 'M-003-U01', kelas: 'Nomina', makna: 'mata yang indah; anak mata', gender: 'Feminim'},
+    { jenis: 'Sanskerta', kata: 'adhikāra', maha: 'M-006', upa: 'M-006-U07', kelas: 'Nomina', makna: 'wewenang; kekuasaan; hak', gender: 'Maskulin'},
+    { jenis: 'Sanskerta', kata: 'cakravāla', maha: 'M-001', upa: 'M-001-U01', kelas: 'Nomina', makna: 'lingkaran; lingkar cakrawala', gender: 'Netral'},
     
     { jenis: 'Diksi', kata: 'adagium', makna: 'peribahasa; pepatah', kelas: 'Nomina', gender: 'Netral', asal: 'Latin'},
     { jenis: 'Diksi', kata: 'hikmah', makna: 'kebijaksanaan; makna yang dalam', kelas: 'Nomina', gender: 'Netral', asal: 'Arab'},
