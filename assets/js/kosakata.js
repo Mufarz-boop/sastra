@@ -2214,7 +2214,7 @@
     
   ];
 
-    var $ = function (id) { return document.getElementById(id); };
+  var $ = function (id) { return document.getElementById(id); };
   var WARNA = ['#6e4a96', '#b8517a', '#a9605b', '#a85d1c', '#35706f', '#4a5cab', '#735a93'];
   var mode = 'kategori', maha = '', upa = '';
   var namaMaha = {}, namaUpa = {};
@@ -2326,8 +2326,10 @@
     this.setAttribute('aria-expanded', String($('menu').classList.toggle('is-open')));
   };
 
-  // klik di mana saja menutup modal
-  $('detail').onclick = function () { this.close(); };
+  // modal hanya bisa ditutup lewat tombol Tutup
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && $('detail').open) ev.preventDefault();
+  });
 
   var p = new URLSearchParams(location.search);
   upa = namaUpa[p.get('upavarga')] ? p.get('upavarga') : '';
