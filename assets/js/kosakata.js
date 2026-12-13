@@ -519,7 +519,7 @@
     { jenis: 'Sanskerta', kata: 'godhā', maha: 'M-002', upa: 'M-002-U03', kelas: 'Nomina', makna: 'biawak', gender: 'Feminim'},
     { jenis: 'Sanskerta', kata: 'kūrma', maha: 'M-002', upa: 'M-002-U03', kelas: 'Nomina', makna: 'kura-kura', gender: 'Maskulin'},
     { jenis: 'Sanskerta', kata: 'karkaṭa', maha: 'M-002', upa: 'M-002-U04', kelas: 'Nomina', makna: 'kepiting', gender: 'Maskulin'},
-    { jenis: 'Sanskerta', kata: 'nakra', maha: 'M-002', upa: 'M-002-U04', kelas: 'Nomina', makna: 'buaya', gender: 'Maskulin'},
+    { jenis: 'Sanskerta', kata: 'nakra', maha: 'M-002', upa: 'M-002-U03', kelas: 'Nomina', makna: 'buaya; aligator', gender: 'Maskulin'},
     { jenis: 'Sanskerta', kata: 'śiśumāra', maha: 'M-002', upa: 'M-002-U04', kelas: 'Nomina', makna: 'lumba-lumba', gender: 'Maskulin'},
     { jenis: 'Sanskerta', kata: 'timingila', maha: 'M-002', upa: 'M-002-U04', kelas: 'Nomina', makna: 'ikan paus', gender: 'Maskulin'},
     { jenis: 'Sanskerta', kata: 'makara', maha: 'M-002', upa: 'M-002-U04', kelas: 'Nomina', makna: 'makara', gender: 'Maskulin'},
@@ -2210,7 +2210,8 @@
     { jenis: 'Diksi', kata: 'ugahari', makna: 'sedang; secukupnya; tidak berlebihan', kelas: 'Adjektiva', gender: 'Netral', asal: 'Belum pasti'},
     { jenis: 'Diksi', kata: 'bianglala', makna: 'pelangi', kelas: 'Nomina', gender: 'Netral', asal: 'Melayu'},
     { jenis: 'Diksi', kata: 'lengkara', makna: 'mustahil; tidak mungkin ada', kelas: 'Adjektiva', gender: 'Netral', asal: 'Melayu'},
-
+    { jenis: 'Diksi', kata: 'buaya', makna: 'reptil besar berkulit tebal, bertubuh memanjang, berekor kuat, dan hidup di lingkungan perairan', kelas: 'Nomina', gender: 'Netral', asal: 'Melayu'},
+    
   ];
 
     var $ = function (id) { return document.getElementById(id); };
