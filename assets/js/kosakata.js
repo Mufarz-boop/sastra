@@ -1843,7 +1843,7 @@
     { jenis: 'Diksi', kata: 'kerbau', makna: 'hewan mamalia besar bertanduk', kelas: 'Nomina', gender: 'Netral', asal: 'Melayu'},
     { jenis: 'Diksi', kata: 'kerdil', makna: 'sangat kecil; tidak berkembang', kelas: 'Adjektiva', gender: 'Netral', asal: 'Melayu'},
     { jenis: 'Diksi', kata: 'kerlip', makna: 'kilau kecil yang bergerak', kelas: 'Nomina', gender: 'Netral', asal: 'Melayu'},
-    { jenis: 'Diksi', kata: 'kesuma', makna: 'bunga', kelas: 'Nomina', gender: 'Netral', asal: 'Sanskerta'},
+    { jenis: 'Diksi', kata: 'kusuma', makna: 'bunga; perempuan cantik', kelas: 'Nomina', gender: 'Netral', asal: 'Sanskerta'},
     { jenis: 'Diksi', kata: 'kijang', makna: 'hewan berkaki cepat dan bertanduk', kelas: 'Nomina', gender: 'Netral', asal: 'Melayu'},
     { jenis: 'Diksi', kata: 'kinerja', makna: 'hasil dan mutu kerja', kelas: 'Nomina', gender: 'Netral', asal: 'Melayu'},
     { jenis: 'Diksi', kata: 'klasik', makna: 'bersifat kuno namun tetap bernilai', kelas: 'Adjektiva', gender: 'Netral', asal: 'Latin'},
