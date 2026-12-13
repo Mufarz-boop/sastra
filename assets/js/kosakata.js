@@ -2211,6 +2211,7 @@
     { jenis: 'Diksi', kata: 'bianglala', makna: 'pelangi', kelas: 'Nomina', gender: 'Netral', asal: 'Melayu'},
     { jenis: 'Diksi', kata: 'lengkara', makna: 'mustahil; tidak mungkin ada', kelas: 'Adjektiva', gender: 'Netral', asal: 'Melayu'},
     { jenis: 'Diksi', kata: 'buaya', makna: 'reptil besar berkulit tebal, bertubuh memanjang, berekor kuat, dan hidup di lingkungan perairan', kelas: 'Nomina', gender: 'Netral', asal: 'Melayu'},
+    { jenis: 'Diksi', kata: 'bagaskara', makna: 'matahari', kelas: 'Nomina', gender: 'Netral', asal: 'Jawa (via Sanskerta)'},
     
   ];
 
