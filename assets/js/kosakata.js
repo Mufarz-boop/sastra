@@ -1216,7 +1216,7 @@
     { jenis: 'Sanskerta', kata: 'antima', maha: 'M-013', upa: 'M-013-U08', kelas: 'Adjektiva', makna: 'terakhir', gender: 'Netral'},
     { jenis: 'Sanskerta', kata: 'nīrava', maha: 'M-018', upa: 'M-018-U08', kelas: 'Adjektiva', makna: 'sunyi; tanpa suara', gender: 'Netral'},
     { jenis: 'Sanskerta', kata: 'sakhya', maha: 'M-006', upa: 'M-006-U04', kelas: 'Nomina', makna: 'persahabatan', gender: 'Netral'},
-    { jenis: 'Sanskerta', kata: 'aparicaya', maha: 'M-004', upa: 'M-004-U04', kelas: 'Nomina', makna: 'ketidakakraban; tidak kenal', gender: 'Maskulin'},
+    { jenis: 'Sanskerta', kata: 'aparicita', maha: 'M-004', upa: 'M-004-U04', kelas: 'Adjektiva', makna: 'tidak dikenal; tidak mengenal', gender: 'Netral'},
     { jenis: 'Sanskerta', kata: 'punar', maha: 'M-013', upa: 'M-013-U07', kelas: 'Adverbia', makna: 'lagi; kembali', gender: 'No gender'},
     { jenis: 'Sanskerta', kata: 'vismṛti', maha: 'M-004', upa: 'M-004-U02', kelas: 'Nomina', makna: 'kelupaan; lupa', gender: 'Feminim'},
     { jenis: 'Sanskerta', kata: 'ukti', maha: 'M-012', upa: 'M-012-U02', kelas: 'Nomina', makna: 'ucapan; perkataan', gender: 'Feminim'},
