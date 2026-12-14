@@ -25,6 +25,7 @@
     </header>
     <section id="m-kategori">
       <div class="rak" id="rak" aria-label="Mahāvarga"></div>
+      <button class="btn-artikel" id="btn-artikel" type="button" aria-haspopup="dialog" hidden></button>
       <div class="chip" id="upa" aria-label="Upavarga"></div>
       <div class="chip" id="jenis-kat" aria-label="Jenis" hidden>
         <button type="button" data-k="" aria-pressed="true">Semua jenis</button>
@@ -51,7 +52,14 @@
     <p class="detail__makna" id="d-makna"></p>
     <dl id="d-info"></dl>
   </dialog>
+  <dialog class="artikel" id="artikel" aria-labelledby="a-judul">
+    <form method="dialog"><button>Tutup</button></form>
+    <small id="a-topik"></small>
+    <h2 id="a-judul"></h2>
+    <div id="a-isi"></div>
+  </dialog>
   <script src="../../assets/js/kosakata.js"></script>
+  <script src="../../assets/js/artikel.js"></script>
   <script src="../../assets/js/offline.js"></script>
 </body>
 </html>
