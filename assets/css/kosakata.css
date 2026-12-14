@@ -114,3 +114,4 @@ input[type="search"]::-webkit-search-cancel-button { appearance: none; width: 18
 .artikel figcaption, .sumber { font-size: .8rem; color: #52706a; }
 .artikel a { color: #35706f; }
 .status-artikel { margin: 10px 0 0; text-align: center; font-size: .8rem; opacity: .8; }
+.karya { white-space: pre-line; font-family: var(--font-serif); text-align: center; }

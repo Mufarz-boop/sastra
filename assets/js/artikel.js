@@ -89,12 +89,29 @@
       ['Apakah filsafat hanya dari Barat?', 'Tidak. Artikel juga membahas tradisi Islam, India, Buddha, Tiongkok, dan Afrika.']]]
   };
 
+  // ---- Artikel per upavarga (dikerjakan satu per satu) ----
+  TOPIK['M-001-U01'] = ['Langit', 'आकाश', 'M24 74a16 16 0 0 1 4-31a22 22 0 0 1 42-4a18 18 0 0 1 8 35ZM80 6l3 9l9 3l-9 3l-3 9l-3-9l-9-3l9-3Z', [
+    ['Mengapa langit siang tampak biru?', 'Udara menghamburkan cahaya biru dari Matahari lebih banyak daripada cahaya merah. Saat senja, warna yang sampai ke mata bergeser ke kemerahan.'],
+    ['Apa yang bisa dibaca dari langit?', 'Perubahan cuaca: awan yang menebal menandakan hujan, sedangkan langit bersih menandakan cuaca cerah dalam waktu dekat.'],
+    ['Mengapa banyak budaya memuliakan langit?', 'Artikel menyebut dewi Nut di Mesir, dewa-dewa langit di berbagai tradisi, dan gagasan tujuh langit. Langit yang luas dan tak terjangkau menjadi tempat manusia meletakkan kisah tentang yang agung.'],
+    ['Kaitan dengan genre puisi alam', 'Warna, awan, dan bintang memberi penyair citraan yang mudah dibayangkan. Coba amati langit hari ini: warna apa yang pertama kamu lihat, dan perasaan apa yang dibawanya?']]];
+
+  var GENRE = {
+    'M-001-U01': 'Puisi alam'
+  };
+
+  // Karya sesuai genre. Isi HANYA dengan karya milikmu sendiri, berlisensi bebas,
+  // atau yang sudah menjadi domain publik. Contoh:
+  // 'M-001-U01': { judul: '...', pengarang: '...', teks: `baris pertama
+  // baris kedua` }
+  var KARYA = {};
+
   var SIMPAN = 'artikel-wiki'; // tidak ikut terhapus saat versi sw.js dinaikkan
   var LEWATI = /^(referensi|pranala luar|lihat (pula|juga)|daftar pustaka|catatan( kaki)?|bacaan lanjutan|rujukan|sumber)$/i;
 
   var $ = function (id) { return document.getElementById(id); };
   var tombol = $('btn-artikel'), kotak = $('artikel'), status = $('status-artikel');
-  var aktif = null, giliran = 0, sedangMengunduh = false;
+  var aktif = null, kunci = '', warna = '', giliran = 0, sedangMengunduh = false;
 
   function el(tag, teks, induk) {
     var n = document.createElement(tag);
@@ -231,23 +248,32 @@
     s.appendChild(document.createTextNode('. Disimpan ' + new Date(data.tanggal).toLocaleDateString('id', { dateStyle: 'long' }) + '.'));
   }
 
-  // Tombol mengikuti buku yang sedang dibuka di rak.
+  // Tombol mengikuti buku dan upavarga yang sedang dibuka.
   function sinkron() {
     var buku = $('rak').querySelector('[aria-pressed="true"]');
-    aktif = buku && TOPIK[buku.dataset.k] ? buku : null;
-    tombol.hidden = !aktif;
-    if (aktif) tombol.textContent = 'Artikel & pembahasan: ' + aktif.title;
+    var upa = buku && $('upa').querySelector('[aria-pressed="true"]');
+    var khusus = !!(upa && TOPIK[upa.dataset.k]); // upavarga tanpa artikel memakai artikel mahavarga
+    aktif = khusus ? upa : buku;
+    kunci = aktif ? aktif.dataset.k : '';
+    warna = buku ? buku.style.backgroundColor : '';
+    tombol.hidden = !TOPIK[kunci];
+    if (TOPIK[kunci]) tombol.textContent = 'Artikel & pembahasan: ' + aktif.textContent;
   }
 
   tombol.onclick = function () {
-    var t = TOPIK[aktif.dataset.k], isi = $('a-isi'), nomor = ++giliran;
-    $('a-topik').textContent = aktif.title;
+    var t = TOPIK[kunci], karya = KARYA[kunci], isi = $('a-isi'), nomor = ++giliran;
+    $('a-topik').textContent = aktif.textContent + (GENRE[kunci] ? ' · Genre: ' + GENRE[kunci] : '');
     $('a-judul').textContent = t[0];
     $('a-gambar').textContent = '';
-    $('a-gambar').style.backgroundColor = aktif.style.backgroundColor;
+    $('a-gambar').style.backgroundColor = warna;
     gambar(t[2], t[1], $('a-gambar'));
     isi.textContent = '';
     var artikel = el('article', 'Memuat artikel…', isi);
+    if (karya) {
+      el('h3', karya.judul, isi);
+      el('small', karya.pengarang, isi);
+      el('p', karya.teks, isi).className = 'karya';
+    }
     el('h3', 'Pembahasan', isi);
     el('small', 'Catatan SASTRA atas artikel di atas, bukan bagian dari Wikipedia.', isi);
     t[3].forEach(function (p) {
@@ -268,6 +294,7 @@
   };
 
   $('rak').addEventListener('click', sinkron);
+  $('upa').addEventListener('click', sinkron);
   window.addEventListener('online', unduhSemua);
   sinkron();
   unduhSemua();
