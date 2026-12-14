@@ -1198,7 +1198,7 @@
     { jenis: 'Sanskerta', kata: 'vāṇī', maha: 'M-012', upa: 'M-012-U02', kelas: 'Nomina', makna: 'suara; ucapan; tutur; perkataan', gender: 'Feminin' },
     { jenis: 'Sanskerta', kata: 'mauna', maha: 'M-012', upa: 'M-012-U02', kelas: 'Nomina', makna: 'keheningan; keadaan diam; kebisuan', gender: 'Netral' },
     { jenis: 'Sanskerta', kata: 'śarīra', maha: 'M-003', upa: 'M-003-U04', kelas: 'Nomina', makna: 'tubuh; badan jasmani', gender: 'Netral' },
-    { jenis: 'Sanskerta', kata: 'ārya', maha: 'M-018', upa: 'M-018-U01', kelas: 'Adjektiva', makna: 'mulia; terhormat; terpuji; berbudi luhur', gender: 'Maskulin' },
+    { jenis: 'Sanskerta', kata: 'ārya', maha: 'M-008', upa: 'M-008-U01', kelas: 'Adjektiva', makna: 'mulia; terhormat; terpuji; berbudi luhur', gender: 'Maskulin' },
     { jenis: 'Sanskerta', kata: 'sāmīpya', maha: 'M-014', upa: 'M-014-U08', kelas: 'Nomina', makna: 'kedekatan', gender: 'Netral'},
     { jenis: 'Sanskerta', kata: 'sīmā', maha: 'M-014', upa: 'M-014-U04', kelas: 'Nomina', makna: 'batas; perbatasan', gender: 'Feminim'},
     { jenis: 'Sanskerta', kata: 'gata', maha: 'M-016', upa: 'M-016-U04', kelas: 'Adjektiva', makna: 'telah pergi; berlalu', gender: 'Netral'},
