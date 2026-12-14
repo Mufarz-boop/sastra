@@ -71,6 +71,8 @@ input[type="search"]::-webkit-search-cancel-button { appearance: none; width: 18
 @keyframes muncul { from { opacity: 0; translate: 0 30px; scale: .94; } }
 .swatch { display: block; height: 84px; flex-shrink: 0; margin-bottom: 6px; border-radius: 4px 14px 4px 4px; border: 1px solid #23403a33; }
 .detail__warna { width: 120px; height: 120px; margin: 24px auto 0; border-radius: 50%; border: 6px solid #fff; box-shadow: 0 0 0 1px #23403a33, 0 12px 28px #23403a33; }
+.daftar .kelompok { grid-column: 1 / -1; }
+.kelompok h3 { font: 700 1.3rem var(--font-serif); margin: 12px 0 0; padding-bottom: 8px; border-bottom: 2px solid #35706f55; }
 @media (max-width: 700px) {
   .nav__toggle { display: block; }
   .nav__menu { display: none; width: 100%; flex-direction: column; padding-top: 14px; text-align: center; }
