@@ -105,6 +105,30 @@
       ['Apakah śūnyatā berarti nihil?', 'Bukan. Maksudnya segala sesuatu bergantung pada sebab dan syarat, sehingga bisa berubah.']]]
   };
 
+  // Tampilan tiap topik: [kata Devanagari, gambar (path SVG 100x100), 4 kartu kata 'kata=arti']
+  var VISUAL = {
+    'M-001': ['प्रकृति', 'M5 80L35 35L52 60L66 42L95 80ZM72 14a9 9 0 1 0 .1 0', 'sūrya=matahari|megha=awan|nadī=sungai|vāyu=angin'],
+    'M-002': ['जीव', 'M50 85C20 75 10 55 12 42C30 42 45 55 50 85C55 55 70 42 88 42C90 55 80 75 50 85ZM50 70C35 50 38 30 50 15C62 30 65 50 50 70Z', 'siṃha=singa|gaja=gajah|mayūra=merak|padma=teratai'],
+    'M-003': ['शरीर', 'M50 12a11 11 0 1 0 .1 0M50 34V65M22 45L50 38L78 45M32 90L50 65L68 90', 'śiras=kepala|netra=mata|hasta=tangan|pāda=kaki'],
+    'M-004': ['मनस्', 'M50 12C28 12 18 28 20 44C10 52 16 70 30 70C32 84 48 88 50 78C52 88 68 84 70 70C84 70 90 52 80 44C82 28 72 12 50 12ZM50 12V78', 'manas=pikiran|buddhi=budi; intelek|smṛti=ingatan|kalpanā=imajinasi'],
+    'M-005': ['रस', 'M50 85C10 58 8 30 28 20C40 15 48 22 50 32C52 22 60 15 72 20C92 30 90 58 50 85Z', 'sukha=kebahagiaan|śoka=kesedihan|krodha=kemarahan|bhaya=ketakutan'],
+    'M-006': ['समाज', 'M30 22a10 10 0 1 0 .1 0M70 22a10 10 0 1 0 .1 0M50 40a11 11 0 1 0 .1 0M10 70C12 44 40 44 40 52M90 70C88 44 60 44 60 52M28 90C28 58 72 58 72 90', 'grāma=desa|nagara=kota|sabhā=majelis|mitra=teman'],
+    'M-007': ['कुल', 'M50 90V45M50 62L28 48M50 55L74 38M50 10a18 18 0 1 0 .1 0M24 28a12 12 0 1 0 .1 0M78 18a12 12 0 1 0 .1 0M30 90H70', 'pitṛ=ayah|mātṛ=ibu|bhrātṛ=saudara laki-laki|svasṛ=saudara perempuan'],
+    'M-008': ['आत्मन्', 'M50 14C26 14 24 46 30 62C36 80 44 88 50 88C56 88 64 80 70 62C76 46 74 14 50 14ZM36 44H45M55 44H64M41 68Q50 74 59 68', 'nara=manusia laki-laki|nārī=perempuan|nāman=nama|vayas=usia'],
+    'M-009': ['धर्म', 'M50 10a40 40 0 1 0 .1 0M50 40a10 10 0 1 0 .1 0M50 10V40M50 60V90M10 50H40M60 50H90M22 22L43 43M57 57L78 78M78 22L57 43M43 57L22 78', 'dharma=kewajiban; ajaran|karma=perbuatan|pūjā=pemujaan|śraddhā=iman'],
+    'M-010': ['विद्या', 'M50 30C38 20 22 20 10 24V78C22 74 38 74 50 84C62 74 78 74 90 78V24C78 20 62 20 50 30ZM50 30V84', 'vidyā=pengetahuan|guru=guru|śiṣya=murid|pustaka=buku'],
+    'M-011': ['कला', 'M38 76a10 8 0 1 0 .1 0M48 82V20L82 12V66M72 60a10 8 0 1 0 .1 0M48 34L82 26', 'saṅgīta=musik|nṛtya=tarian|kāvya=puisi|citra=gambar'],
+    'M-012': ['भाषा', 'M12 18H70V56H38L22 70V56H12ZM78 36H90V74H80V86L66 74H46V64', 'bhāṣā=bahasa|akṣara=huruf; suku kata|vākya=kalimat|anuvāda=terjemahan'],
+    'M-013': ['काल', 'M28 12H72M28 88H72M32 12C32 36 50 42 50 50C50 58 32 64 32 88M68 12C68 36 50 42 50 50C50 58 68 64 68 88M40 80H60', 'divasa=hari|rātri=malam|māsa=bulan|ṛtu=musim'],
+    'M-014': ['देश', 'M50 90C36 70 22 56 22 40a28 28 0 0 1 56 0C78 56 64 70 50 90ZM50 30a10 10 0 1 0 .1 0', 'vana=hutan|parvata=gunung|sāgara=lautan|dvīpa=pulau'],
+    'M-015': ['वस्तु', 'M36 14H64M40 14V28C20 36 16 56 24 72C32 90 68 90 76 72C84 56 80 36 60 28V14M22 52H78', 'ghaṭa=periuk|vastra=kain|suvarṇa=emas|darpaṇa=cermin'],
+    'M-016': ['कर्म', 'M62 10a9 9 0 1 0 .1 0M56 34L42 58L60 70L54 92M42 58L30 82L14 86M56 34L36 34L26 48M56 34L68 48L84 46', 'gacchati=pergi|paṭhati=membaca|likhati=menulis|paśyati=melihat'],
+    'M-017': ['संख्या', 'M14 20H86M14 50H86M14 80H86M28 12a8 8 0 1 0 .1 0M52 12a8 8 0 1 0 .1 0M64 42a8 8 0 1 0 .1 0M36 72a8 8 0 1 0 .1 0M60 72a8 8 0 1 0 .1 0M76 72a8 8 0 1 0 .1 0', 'eka=satu|dvi=dua|tri=tiga|ardha=setengah'],
+    'M-018': ['गुण', 'M30 12L48 46H12ZM72 14a18 18 0 1 0 .1 0M32 58H68V90H32Z', 'śubha=baik; berkat|sundara=indah|mahat=besar|mṛdu=lembut'],
+    'M-019': ['सम्बन्ध', 'M36 30a22 22 0 1 0 .1 0M64 30a22 22 0 1 0 .1 0', 'hetu=sebab|phala=akibat; buah|aṃśa=bagian|mūla=akar; sumber'],
+    'M-020': ['तत्त्व', 'M50 50C58 50 58 62 48 62C34 62 34 38 52 38C74 38 74 74 48 74C18 74 18 26 54 26C90 26 90 86 48 86', 'sat=keberadaan; kebenaran|ātman=diri sejati|māyā=ilusi|śūnyatā=kekosongan']
+  };
+
   var $ = function (id) { return document.getElementById(id); };
   var tombol = $('btn-artikel'), kotak = $('artikel');
   var aktif = null;
@@ -124,14 +148,92 @@
     if (aktif) tombol.textContent = 'Artikel & pembahasan: ' + aktif.title;
   }
 
+  function acak(a) {
+    a = a.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  function gambar(path, devanagari, induk) {
+    var ns = 'http://www.w3.org/2000/svg';
+    var svg = document.createElementNS(ns, 'svg'), p = document.createElementNS(ns, 'path');
+    svg.setAttribute('viewBox', '-4 -4 108 108');
+    svg.setAttribute('aria-hidden', 'true');
+    p.setAttribute('d', path);
+    p.setAttribute('pathLength', '1');
+    svg.appendChild(p);
+    induk.appendChild(svg);
+    el('span', devanagari, induk).lang = 'sa';
+  }
+
+  // Kartu yang dibalik untuk melihat arti.
+  function kartu(kata, induk) {
+    el('h3', 'Kenali katanya (ketuk kartu)', induk);
+    var wadah = el('div', '', induk);
+    wadah.className = 'kartu';
+    kata.forEach(function (k) {
+      var b = el('button', k[0], wadah);
+      b.type = 'button';
+      b.onclick = function () {
+        var buka = b.classList.toggle('terbuka');
+        b.textContent = buka ? k[1] : k[0];
+      };
+    });
+  }
+
+  function kuis(kata, induk) {
+    el('h3', 'Uji ingatanmu', induk);
+    var soal = el('p', '', induk), pilihan = el('div', '', induk);
+    var hasil = el('p', '', induk), lagi = el('button', 'Soal berikutnya', induk);
+    var urutan = acak(kata), n = 0;
+    pilihan.className = 'kuis';
+    hasil.setAttribute('aria-live', 'polite');
+    lagi.type = 'button';
+    lagi.className = 'lagi';
+    function tanya() {
+      var benar = urutan[n % urutan.length];
+      soal.textContent = 'Apa arti “' + benar[0] + '”?';
+      pilihan.textContent = hasil.textContent = '';
+      lagi.hidden = true;
+      acak(kata).forEach(function (k) {
+        var b = el('button', k[1], pilihan);
+        b.type = 'button';
+        b.onclick = function () {
+          Array.prototype.forEach.call(pilihan.children, function (x) {
+            x.disabled = true;
+            if (x.textContent === benar[1]) x.classList.add('benar');
+          });
+          if (k !== benar) b.classList.add('salah');
+          hasil.textContent = k === benar ? 'Tepat!' : 'Belum tepat. Jawabannya: ' + benar[1] + '.';
+          lagi.hidden = false;
+        };
+      });
+    }
+    lagi.onclick = function () { n++; tanya(); };
+    tanya();
+  }
+
   tombol.onclick = function () {
-    var a = ARTIKEL[aktif.dataset.k], isi = $('a-isi');
+    var id = aktif.dataset.k, a = ARTIKEL[id], v = VISUAL[id], isi = $('a-isi');
+    var kata = v[2].split('|').map(function (x) { return x.split('='); });
     $('a-topik').textContent = aktif.title;
     $('a-judul').textContent = a[0];
+    $('a-gambar').textContent = '';
+    $('a-gambar').style.backgroundColor = aktif.style.backgroundColor;
+    gambar(v[1], v[0], $('a-gambar'));
     isi.textContent = '';
-    a[1].forEach(function (p) { el('p', p, isi); });
+    el('p', a[1][0], isi);
+    kartu(kata, isi);
+    a[1].slice(1).forEach(function (p) { el('p', p, isi).className = 'sorot'; });
     el('h3', 'Pembahasan', isi);
-    a[2].forEach(function (t) { el('h4', t[0], isi); el('p', t[1], isi); });
+    a[2].forEach(function (t) {
+      var d = el('details', '', isi);
+      el('summary', t[0], d);
+      el('p', t[1], d);
+    });
+    kuis(kata, isi);
     kotak.showModal();
     kotak.scrollTop = 0;
   };
