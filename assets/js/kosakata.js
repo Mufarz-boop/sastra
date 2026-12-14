@@ -2263,7 +2263,9 @@
     { jenis: 'Diksi', kata: 'lengkara', makna: 'mustahil; tidak mungkin ada', kelas: 'Adjektiva', gender: 'Netral', asal: 'Melayu'},
     { jenis: 'Diksi', kata: 'buaya', makna: 'reptil besar berkulit tebal, bertubuh memanjang, berekor kuat, dan hidup di lingkungan perairan', kelas: 'Nomina', gender: 'Netral', asal: 'Melayu'},
     { jenis: 'Diksi', kata: 'bagaskara', makna: 'matahari', kelas: 'Nomina', gender: 'Netral', asal: 'Jawa (via Sanskerta)'},
-    
+    { jenis: 'Diksi', kata: 'kelindan', makna: 'erat menjadi satu; saling terjalin atau berkaitan', kelas: 'Verba', gender: 'Netral', asal: 'Melayu'},
+    { jenis: 'Diksi', kata: 'kelumit', makna: 'sedikit sekali; dalam jumlah amat kecil', kelas: 'Adjektiva', gender: 'Netral', asal: 'Melayu'},
+
   ];
 
   var $ = function (id) { return document.getElementById(id); };
