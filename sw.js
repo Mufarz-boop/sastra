@@ -1,6 +1,6 @@
 /* Service worker SASTRA — membuat situs bisa dibuka tanpa internet.
    Harus berada di folder paling atas (sejajar dengan index.html). */
-const CACHE = 'sastra-v1';
+const CACHE = 'sastra-v2';
 
 /* Semua berkas yang disimpan sejak kunjungan pertama.
    Tambahkan di sini setiap kali membuat halaman/berkas baru. */
@@ -19,6 +19,7 @@ const BERKAS = [
   'assets/css/ruang_sastra.css',
   'assets/css/aula_perpustakaan.css',
   'assets/css/kosakata.css',
+  'assets/js/offline.js',
   'assets/js/index.js',
   'assets/js/handoff.js',
   'assets/js/beranda.js',
