@@ -399,12 +399,12 @@
     { jenis: 'Sanskerta', kata: 'śubha', maha: 'M-018', upa: 'M-018-U07', kelas: 'Adjektiva', makna: 'baik; berkat', gender: 'Netral'},
     { jenis: 'Sanskerta', kata: 'satya', maha: 'M-018', upa: 'M-018-U07', kelas: 'Adjektiva', makna: 'benar', gender: 'Netral'},
     { jenis: 'Sanskerta', kata: 'sundara', maha: 'M-018', upa: 'M-018-U07', kelas: 'Adjektiva', makna: 'indah', gender: 'Netral'},
-    { jenis: 'Sanskerta', kata: 'kṛṣṇa', maha: 'M-018', upa: 'M-018-U01', kelas: 'Adjektiva', makna: 'hitam', gender: 'Netral'},
-    { jenis: 'Sanskerta', kata: 'śveta', maha: 'M-018', upa: 'M-018-U01', kelas: 'Adjektiva', makna: 'putih', gender: 'Netral'},
-    { jenis: 'Sanskerta', kata: 'lohita', maha: 'M-018', upa: 'M-018-U01', kelas: 'Adjektiva', makna: 'merah', gender: 'Netral'},
-    { jenis: 'Sanskerta', kata: 'nīla', maha: 'M-018', upa: 'M-018-U01', kelas: 'Adjektiva', makna: 'biru', gender: 'Netral'},
-    { jenis: 'Sanskerta', kata: 'harita', maha: 'M-018', upa: 'M-018-U01', kelas: 'Adjektiva', makna: 'hijau', gender: 'Netral'},
-    { jenis: 'Sanskerta', kata: 'pīta', maha: 'M-018', upa: 'M-018-U01', kelas: 'Adjektiva', makna: 'kuning', gender: 'Netral'},
+    { jenis: 'Sanskerta', kata: 'kṛṣṇa', maha: 'M-018', upa: 'M-018-U01', kelas: 'Adjektiva', makna: 'hitam', gender: 'Netral', hex: '#212121' },
+    { jenis: 'Sanskerta', kata: 'śveta', maha: 'M-018', upa: 'M-018-U01', kelas: 'Adjektiva', makna: 'putih', gender: 'Netral', hex: '#F5F5F5'},
+    { jenis: 'Sanskerta', kata: 'lohita', maha: 'M-018', upa: 'M-018-U01', kelas: 'Adjektiva', makna: 'merah', gender: 'Netral', hex: '#C62828' },
+    { jenis: 'Sanskerta', kata: 'nīla', maha: 'M-018', upa: 'M-018-U01', kelas: 'Adjektiva', makna: 'biru', gender: 'Netral', hex: '#1565C0' },
+    { jenis: 'Sanskerta', kata: 'harita', maha: 'M-018', upa: 'M-018-U01', kelas: 'Adjektiva', makna: 'hijau', gender: 'Netral', hex: '#4B8B3B'},
+    { jenis: 'Sanskerta', kata: 'pīta', maha: 'M-018', upa: 'M-018-U01', kelas: 'Adjektiva', makna: 'kuning', gender: 'Netral', hex: '#F9A825' },
     { jenis: 'Sanskerta', kata: 'mahat', maha: 'M-018', upa: 'M-018-U04', kelas: 'Adjektiva', makna: 'besar', gender: 'Netral'},
     { jenis: 'Sanskerta', kata: 'laghu', maha: 'M-018', upa: 'M-018-U04', kelas: 'Adjektiva', makna: 'ringan; kecil', gender: 'Netral'},
     { jenis: 'Sanskerta', kata: 'dīrgha', maha: 'M-018', upa: 'M-018-U04', kelas: 'Adjektiva', makna: 'panjang', gender: 'Netral'},
@@ -2382,18 +2382,27 @@
     cocok.forEach(function (e) {
       var b = el('button', '', el('li', '', $('daftar')));
       b.type = 'button';
+      if (e.hex) {
+        var s = el('span', '', b);
+        s.className = 'swatch';
+        s.style.backgroundColor = e.hex;
+        s.setAttribute('aria-hidden', 'true');
+      }
       el('strong', e.kata, b);
-      el('small', [e.jenis, e.kelas, e.gender, e.asal,].filter(Boolean).join(', '), b);
+      el('small', [e.jenis, e.kelas, e.gender, e.asal].filter(Boolean).join(', '), b);
       el('span', e.makna || '', b);
       b.onclick = function () { buka(e); };
     });
   }
 
   function buka(e) {
+    $('d-warna').hidden = !e.hex;
+    $('d-warna').style.backgroundColor = e.hex || '';
     $('d-kata').textContent = e.kata;
     $('d-makna').textContent = e.makna || '';
     $('d-info').textContent = '';
     [['Jenis', e.jenis], ['Kelas kata', e.kelas], ['Gender', e.gender], ['Asal Kata', e.asal],
+     ['Kode warna', e.hex],
      ['Mahāvarga', namaMaha[kodeMaha(e)]], ['Upavarga', namaUpa[e.upa]]].forEach(function (b) {
       if (b[1]) { el('dt', b[0], $('d-info')); el('dd', b[1], $('d-info')); }
     });
@@ -2471,4 +2480,6 @@
   tandai('rak', maha);
   isiUpa();
   tampil();
+
+
 })();
