@@ -92,32 +92,38 @@
           <span class="isi__rom" aria-hidden="true">I</span>
           <h3 class="isi__name">Puisi</h3>
           <p class="isi__desc">Karya yang mengolah kata, irama, imaji, dan perasaan.</p>
+          <a class="isi__lihat" href="#karya" data-kat="puisi"><span data-hitung="puisi">0 karya</span> &rarr;</a>
           <span class="isi__baris" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
         </article>
         <article class="isi__item isi__item--prosa sr">
           <span class="isi__rom" aria-hidden="true">II</span>
           <h3 class="isi__name">Prosa</h3>
           <p class="isi__desc">Karya naratif yang menyampaikan cerita, pengalaman, dan pemikiran.</p>
+          <a class="isi__lihat" href="#karya" data-kat="prosa"><span data-hitung="prosa">0 karya</span> &rarr;</a>
         </article>
         <article class="isi__item isi__item--cerpen sr">
           <span class="isi__rom" aria-hidden="true">III</span>
           <h3 class="isi__name">Cerpen</h3>
           <p class="isi__desc">Cerita pendek dengan ruang narasi yang lebih ringkas.</p>
+          <a class="isi__lihat" href="#karya" data-kat="cerpen"><span data-hitung="cerpen">0 karya</span> &rarr;</a>
         </article>
         <article class="isi__item isi__item--esai sr">
           <span class="isi__rom" aria-hidden="true">IV</span>
           <h3 class="isi__name">Esai</h3>
           <p class="isi__desc">Tulisan yang mengembangkan gagasan, pandangan, dan refleksi.</p>
+          <a class="isi__lihat" href="#karya" data-kat="esai"><span data-hitung="esai">0 karya</span> &rarr;</a>
         </article>
         <article class="isi__item isi__item--monolog sr">
           <span class="isi__rom" aria-hidden="true">V</span>
           <h3 class="isi__name">Monolog</h3>
           <p class="isi__desc">Tulisan yang menyampaikan pemikiran atau percakapan batin seorang tokoh.</p>
+          <a class="isi__lihat" href="#karya" data-kat="monolog"><span data-hitung="monolog">0 karya</span> &rarr;</a>
         </article>
         <article class="isi__item isi__item--catatan sr">
           <span class="isi__rom" aria-hidden="true">VI</span>
           <h3 class="isi__name">Catatan</h3>
           <p class="isi__desc">Tulisan personal yang berisi pengamatan, pengalaman, atau renungan.</p>
+          <a class="isi__lihat" href="#karya" data-kat="catatan"><span data-hitung="catatan">0 karya</span> &rarr;</a>
         </article>
       </div>
     </section>
@@ -130,7 +136,16 @@
         <p class="section__desc">Setiap tulisan memiliki dunianya sendiri. Temukan cerita, pemikiran, dan perasaan yang dituangkan melalui kata-kata.</p>
       </header>
 
-      <div class="naskah sr">
+      <div class="karya-alat" id="karya-alat" hidden>
+        <div class="karya-filter" id="karya-filter" role="group" aria-label="Saring menurut kategori"></div>
+        <label class="karya-cari">
+          <span class="sr-only">Cari karya</span>
+          <input id="karya-cari" type="search" placeholder="Cari karya…" autocomplete="off">
+        </label>
+      </div>
+      <div class="karya-daftar" id="karya-daftar" aria-live="polite"></div>
+
+      <div class="naskah sr" id="karya-kosong">
         <div class="naskah__halaman" aria-hidden="true">
           <span class="naskah__garis naskah__garis--judul"></span>
           <span class="naskah__garis naskah__garis--penulis"></span>
@@ -179,6 +194,27 @@
     </section>
   </main>
 
+  <!-- Pembaca karya -->
+  <dialog class="baca" id="baca" aria-labelledby="baca-judul">
+    <div class="baca__bar">
+      <button type="button" id="baca-kecil" aria-label="Perkecil huruf">A&minus;</button>
+      <button type="button" id="baca-besar" aria-label="Perbesar huruf">A+</button>
+      <button type="button" id="baca-salin">Salin tautan</button>
+      <button type="button" id="baca-tutup">Tutup</button>
+    </div>
+    <article class="baca__naskah">
+      <p class="baca__meta" id="baca-meta"></p>
+      <h2 class="baca__judul" id="baca-judul"></h2>
+      <p class="baca__penulis" id="baca-penulis"></p>
+      <div class="baca__isi" id="baca-isi"></div>
+    </article>
+    <nav class="baca__nav" aria-label="Karya lain">
+      <button type="button" id="baca-sebelum">&larr; Sebelumnya</button>
+      <button type="button" id="baca-sesudah">Berikutnya &rarr;</button>
+    </nav>
+  </dialog>
+
+  <script src="../../assets/js/karya.js"></script>
   <script src="../../assets/js/ruang_sastra.js"></script>
   <script src="../../assets/js/offline.js"></script>
 </body>
