@@ -90,14 +90,41 @@
   };
 
   // ---- Artikel per upavarga (dikerjakan satu per satu) ----
-  TOPIK['M-001-U01'] = ['Langit', 'आकाश', 'M24 74a16 16 0 0 1 4-31a22 22 0 0 1 42-4a18 18 0 0 1 8 35ZM80 6l3 9l9 3l-9 3l-3 9l-3-9l-9-3l9-3Z', [
-    ['Mengapa langit siang tampak biru?', 'Udara menghamburkan cahaya biru dari Matahari lebih banyak daripada cahaya merah. Saat senja, warna yang sampai ke mata bergeser ke kemerahan.'],
-    ['Apa yang bisa dibaca dari langit?', 'Perubahan cuaca: awan yang menebal menandakan hujan, sedangkan langit bersih menandakan cuaca cerah dalam waktu dekat.'],
-    ['Mengapa banyak budaya memuliakan langit?', 'Artikel menyebut dewi Nut di Mesir, dewa-dewa langit di berbagai tradisi, dan gagasan tujuh langit. Langit yang luas dan tak terjangkau menjadi tempat manusia meletakkan kisah tentang yang agung.'],
-    ['Kaitan dengan genre puisi alam', 'Warna, awan, dan bintang memberi penyair citraan yang mudah dibayangkan. Coba amati langit hari ini: warna apa yang pertama kamu lihat, dan perasaan apa yang dibawanya?']]];
+    TOPIK['M-001-U01'] = ['Langit', 'आकाश', 'M24 74a16 16 0 0 1 4-31a22 22 0 0 1 42-4a18 18 0 0 1 8 35ZM80 6l3 9l9 3l-9 3l-3 9l-3-9l-9-3l9-3Z',
+        [
+            [
+                'Mengapa langit siang tampak biru?',
+                'Udara menghamburkan cahaya biru dari Matahari lebih banyak daripada cahaya merah. Saat senja, warna yang sampai ke mata bergeser ke kemerahan.'
+            ],
+            [
+                'Apa yang bisa dibaca dari langit?',
+                'Perubahan cuaca: awan yang menebal dapat menjadi pertanda hujan, sedangkan langit cerah sering menunjukkan kondisi atmosfer yang lebih stabil.'
+            ],
+            [
+                'Mengapa banyak budaya memuliakan langit?',
+                'Berbagai kebudayaan memiliki mitologi dan kepercayaan yang menempatkan langit sebagai sesuatu yang agung. Contohnya adalah dewi Nut dalam mitologi Mesir dan gagasan tentang tujuh langit dalam sejumlah tradisi keagamaan.'
+            ],
+            [
+                'Apa yang dimaksud dengan puisi alam?',
+                'Puisi alam merupakan bentuk puisi yang menjadikan alam, lingkungan, dan berbagai fenomena alam sebagai pusat penggambaran atau perenungan. Alam tidak hanya dilukiskan sebagai pemandangan, tetapi juga dapat menjadi sarana untuk menyampaikan perasaan, pemikiran, dan pengalaman manusia.'
+            ],
+            [
+                'Apa karakteristik puisi alam?',
+                'Puisi alam umumnya memanfaatkan citraan indrawi, penggambaran suasana, simbolisme, dan majas untuk menghadirkan keindahan maupun makna dari lingkungan. Unsur seperti langit, awan, cahaya, hujan, angin, dan bintang dapat menjadi objek pengamatan sekaligus sumber metafora.'
+            ],
+            [
+                'Bagaimana langit menjadi inspirasi dalam puisi?',
+                'Langit memiliki beragam karakter visual dan suasana. Langit biru dapat menggambarkan ketenangan dan keluasan, senja dapat melambangkan peralihan atau perpisahan, sedangkan malam berbintang dapat menghadirkan kesan keheningan dan perenungan. Makna tersebut bergantung pada konteks dan interpretasi penyair.'
+            ],
+            [
+                'Bagaimana menciptakan puisi berdasarkan pengamatan langit?',
+                'Mulailah dengan mengamati warna, bentuk awan, cahaya, perubahan suasana, dan keadaan langit. Pilih satu kesan yang paling kuat, kemudian ungkapkan melalui citraan, pilihan diksi, perbandingan, dan metafora. Dengan demikian, puisi tidak hanya menggambarkan apa yang terlihat, tetapi juga menyampaikan pengalaman batin penyair.'
+            ]
+        ]
+    ];
 
   var GENRE = {
-    'M-001-U01': 'Puisi alam'
+    'M-001-U01': 'Rumpun Ilmu Alam'
   };
 
   // Karya sesuai genre. Isi HANYA dengan karya milikmu sendiri, berlisensi bebas,
