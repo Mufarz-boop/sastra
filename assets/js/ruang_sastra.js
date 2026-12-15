@@ -106,7 +106,7 @@
   KATEGORI.forEach(function (k) { NAMA[k[0]] = k[1]; });
 
   var karya = (window.KARYA || []).filter(function (k) {
-    var ok = k && k.id && k.judul && k.isi && NAMA[k.kategori];
+    var ok = k && k.id && k.judul && (k.isi || k.wikisumber) && NAMA[k.kategori];
     if (!ok && window.console) console.warn('Karya dilewati (kolom id, judul, isi, atau kategori tidak valid):', k);
     return ok;
   }).sort(function (a, b) { return String(b.tanggal || '').localeCompare(String(a.tanggal || '')); });
@@ -131,11 +131,45 @@
     return isNaN(d) ? '' : d.toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
   }
   function menitBaca(teks) {
-    return Math.max(1, Math.round(teks.split(/\s+/).filter(Boolean).length / 200));
+    return Math.max(1, Math.round(String(teks || '').split(/\s+/).filter(Boolean).length / 200));
+  }
+  function labelMenit(k) { return k.isi ? menitBaca(k.isi) + ' menit baca' : ''; }
+
+  /* Karya dengan kolom `wikisumber` (judul halaman di id.wikisource.org)
+     diambil dari Wikisumber saat dibuka, lalu disimpan di memori. */
+  function ambilWikisumber(k) {
+    if (k.isi) return Promise.resolve(k.isi);
+    if (k._janji) return k._janji;
+    var url = 'https://id.wikisource.org/w/api.php?action=parse&format=json&origin=*&redirects=1&prop=text&page=' +
+      encodeURIComponent(k.wikisumber);
+    k._janji = fetch(url).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function (d) {
+      if (!d || !d.parse || !d.parse.text) throw new Error('halaman tidak ditemukan');
+      var doc = new DOMParser().parseFromString(d.parse.text['*'], 'text/html');
+      ['table', 'style', 'script', 'sup.reference', '.mw-editsection', '.noprint', '.ws-noexport',
+       '#headertemplate', '.licenseContainer', '.navbox'].forEach(function (sel) {
+        doc.querySelectorAll(sel).forEach(function (n) { n.remove(); });
+      });
+      function teksBlok(n) {
+        n.querySelectorAll('br').forEach(function (b) { b.replaceWith('\n'); });
+        return n.textContent.trim();
+      }
+      var puisi = doc.querySelector('.poem');
+      var blok = puisi
+        ? (puisi.querySelector('p') ? Array.prototype.slice.call(puisi.querySelectorAll('p')) : [puisi])
+        : Array.prototype.slice.call(doc.querySelectorAll('p'));
+      var isi = blok.map(teksBlok).filter(Boolean).join('\n\n');
+      if (!isi) throw new Error('teks kosong');
+      k.isi = isi;
+      return isi;
+    }).catch(function (e) { k._janji = null; throw e; });
+    return k._janji;
   }
   function kutipan(k) {
     if (k.kutipan) return k.kutipan;
-    var t = k.isi.replace(/\s+/g, ' ').trim();
+    var t = String(k.isi || '').replace(/\s+/g, ' ').trim();
     return t.length > 140 ? t.slice(0, 140).replace(/\s+\S*$/, '') + '…' : t;
   }
   function cocok(k) {
@@ -186,7 +220,7 @@
       var kartu = el('article', '', 'karya-kartu', daftar);
       var meta = el('p', '', 'karya-kartu__meta', kartu);
       el('span', NAMA[k.kategori], '', meta);
-      el('span', menitBaca(k.isi) + ' menit baca', '', meta);
+      if (labelMenit(k)) el('span', labelMenit(k), '', meta);
       var h = el('h3', '', 'karya-kartu__judul', kartu);
       var a = el('a', k.judul, '', h);
       a.href = '#baca-' + k.id;
@@ -209,6 +243,20 @@
   function isiTeks(k, induk) {
     induk.textContent = '';
     induk.className = 'baca__isi' + (k.kategori === 'puisi' ? ' baca__isi--puisi' : '');
+    if (!k.isi) {
+      el('p', 'Memuat karya dari Wikisumber…', '', induk);
+      ambilWikisumber(k).then(function () {
+        if (aktifId === k.id) bukaKarya(k.id, true);
+      }, function () {
+        if (aktifId !== k.id) return;
+        induk.textContent = '';
+        var p = el('p', 'Karya belum dapat dimuat (butuh koneksi internet). Baca di sumbernya: ', '', induk);
+        var a = el('a', k.sumber || 'Wikisumber', '', p);
+        a.href = k.sumber || ('https://id.wikisource.org/wiki/' + encodeURIComponent(k.wikisumber));
+        a.target = '_blank'; a.rel = 'noopener';
+      });
+      return;
+    }
     k.isi.replace(/\r/g, '').trim().split(/\n\s*\n/).forEach(function (blok) {
       el('p', blok.trim(), '', induk);
     });
@@ -221,10 +269,14 @@
     aktifId = id;
     if (!terlihat.some(function (x) { return x.id === id; })) terlihat = karya.slice();
     document.getElementById('baca-meta').textContent =
-      NAMA[k.kategori] + (k.tanggal ? ' · ' + tanggalIndo(k.tanggal) : '') + ' · ' + menitBaca(k.isi) + ' menit baca';
+      NAMA[k.kategori] + (k.tanggal ? ' · ' + tanggalIndo(k.tanggal) : '') + (labelMenit(k) ? ' · ' + labelMenit(k) : '');
     document.getElementById('baca-judul').textContent = k.judul;
     document.getElementById('baca-penulis').textContent = k.penulis ? 'oleh ' + k.penulis : '';
     isiTeks(k, document.getElementById('baca-isi'));
+    var sumber = document.getElementById('baca-sumber');
+    var info = [k.sumber ? 'Sumber: ' + k.sumber : '', k.lisensi ? k.lisensi : ''].filter(Boolean).join(' · ');
+    sumber.textContent = info;
+    sumber.hidden = !info;
     var p = terlihat.findIndex(function (x) { return x.id === id; });
     document.getElementById('baca-sebelum').disabled = p <= 0;
     document.getElementById('baca-sesudah').disabled = p < 0 || p >= terlihat.length - 1;

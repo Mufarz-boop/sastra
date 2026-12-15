@@ -686,6 +686,7 @@ html.sr-ready .sr:not(.is-in) { opacity: 0; transform: translateY(24px); }
 .baca__isi { margin-top: 32px; font-size: var(--huruf); line-height: 1.95; }
 .baca__isi p { margin-bottom: 1.4em; max-width: 60ch; overflow-wrap: anywhere; }
 .baca__isi--puisi p { white-space: pre-line; font-family: var(--font-serif); font-size: calc(var(--huruf) * 1.05); line-height: 1.8; }
+.baca__sumber { margin-top: 28px; padding-top: 14px; border-top: 1px solid rgba(47,74,70, 0.12); font-size: 0.78rem; line-height: 1.6; color: rgba(43,59,56, 0.65); overflow-wrap: anywhere; }
 .baca__nav { display: flex; justify-content: space-between; gap: 12px; padding: 16px clamp(22px, 6vw, 72px) 28px; border-top: 1px solid rgba(47,74,70, 0.12); }
 
 @media (prefers-reduced-motion: reduce) {
