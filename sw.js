@@ -3,7 +3,7 @@
 // Daftar PDF diambil dari karya.js, jadi tidak perlu ditulis ulang di sini.
 importScripts('assets/js/karya.js');
 
-const CACHE = 'sastra-v11';
+const CACHE = 'sastra-v13';
 
 /* Semua berkas yang disimpan sejak kunjungan pertama.
    Tambahkan di sini setiap kali membuat halaman/berkas baru. */
@@ -28,6 +28,8 @@ const BERKAS = [
   'assets/js/beranda.js',
   'assets/js/ensiklopedia.js',
   'assets/js/karya.js',
+  'assets/vendor/pdf.min.mjs',
+  'assets/vendor/pdf.worker.min.mjs',
   'assets/js/ruang_sastra.js',
   'assets/js/aula_perpustakaan.js',
   'assets/js/kosakata.js',
@@ -63,8 +65,11 @@ self.addEventListener('install', e => {
     const cache = await caches.open(CACHE);
     await cache.addAll(BERKAS.map(b => new Request(b, { cache: 'reload' })));
     // PDF yang salah nama tidak boleh menggagalkan mode offline.
-    await Promise.all(DAFTAR_KARYA.map(k =>
-      cache.add('assets/karya/' + encodeURIComponent(k.file)).catch(() => {})));
+    const tambahan = DAFTAR_KARYA.flatMap(k => [
+      'assets/karya/' + encodeURIComponent(k.file),
+      ...(k.sampul ? ['assets/sampul/' + encodeURIComponent(k.sampul)] : [])
+    ]);
+    await Promise.all(tambahan.map(f => cache.add(f).catch(() => {})));
     await simpanFont(cache).catch(() => {}); // font gagal tidak membatalkan pemasangan
     await self.skipWaiting();
   })());

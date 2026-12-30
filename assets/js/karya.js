@@ -2,6 +2,11 @@
    DAFTAR KARYA
    Menambah karya: 1) taruh PDF di assets/karya/
                    2) salin satu blok { ... }, di bawah ini
+
+   Pilihan untuk tiap karya (boleh dikosongkan):
+     sampul: nama gambar di assets/sampul/  (rasio 2:3, mis. 800x1200)
+     warna : warna sampul bawaan, mis. '#1F4E5F'
+     model : model sampul bawaan, 1 sampai 5
    ========================================================== */
 var DAFTAR_KARYA = [
   {
@@ -9,7 +14,10 @@ var DAFTAR_KARYA = [
     penulis: 'Nama Penulis',
     kategori: 'Puisi', // Puisi, Prosa, Cerpen, Esai, Monolog, Catatan
     kutipan: 'Ganti blok ini dengan karya pertamamu.',
-    file: 'contoh.pdf'
+    file: 'contoh.pdf',
+    sampul: '',
+    warna: '',
+    model: ''
   },
 ];
 
@@ -132,7 +140,9 @@ var DAFTAR_KARYA = [
 
   var IKON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-9-1v14c4-1 7-.6 9 1 2-1.6 5-2 9-1V5c-4-1-7-.6-9 1zm0 0v14"/></svg>';
 
-  DAFTAR_KARYA.forEach(function (k) {
+  var WARNA = ['#6E2F3A', '#27496D', '#7A4A1E', '#44553A', '#4B3560', '#2B2F33', '#8A3B2B', '#1F5C5A'];
+
+  DAFTAR_KARYA.forEach(function (k, urutan) {
     var url = '../../assets/karya/' + encodeURIComponent(k.file);
     var kartu = buat('li', 'karya', '', rak);
     var a = buat('a', 'karya__tautan', '', kartu);
@@ -140,10 +150,24 @@ var DAFTAR_KARYA = [
     a.target = '_blank';
     a.rel = 'noopener';
 
-    var sampul = buat('span', 'karya__sampul karya__sampul--' + k.kategori.toLowerCase(), '', a);
+    // Sampul bawaan: warna dan model bergiliran supaya rak tidak monoton.
+    var model = Number(k.model) >= 1 && Number(k.model) <= 5 ? Number(k.model) : urutan % 5 + 1;
+    var sampul = buat('span', 'karya__sampul karya__sampul--m' + model, '', a);
+    sampul.style.setProperty('--kain', k.warna || WARNA[urutan % WARNA.length]);
     buat('span', 'karya__kategori', k.kategori, sampul);
     buat('span', 'karya__judul', k.judul, sampul);
     buat('span', 'karya__penulis', k.penulis, sampul);
+
+    if (k.sampul) {
+      var gambarSampul = buat('img', 'karya__gambar', '', sampul);
+      var keterangan = buat('span', 'karya__keterangan', k.judul + ', ' + k.penulis, a);
+      gambarSampul.alt = 'Sampul ' + k.judul;
+      gambarSampul.onload = function () { sampul.classList.add('karya__sampul--gambar'); };
+      // Gambar tidak ditemukan: sampul bawaan tetap tampil.
+      gambarSampul.onerror = function () { gambarSampul.remove(); keterangan.remove(); };
+      gambarSampul.src = '../../assets/sampul/' + encodeURIComponent(k.sampul);
+    }
+
     buat('span', 'karya__kutipan', k.kutipan, a);
     var tombol = buat('span', 'karya__baca', '', a);
     tombol.innerHTML = IKON;
