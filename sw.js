@@ -31,8 +31,7 @@ const BERKAS = [
   'assets/js/artikel.js',
   'assets/icon/favicon.svg',
   'assets/image/gateway_background.png',
-  'assets/image/lanskap-malam.svg',
-  'assets/image/Angkasa-Aryanegara-Aleandra.png'
+  'assets/image/lanskap-malam.svg'
 ];
 
 const FONT_HOST = ['fonts.googleapis.com', 'fonts.gstatic.com'];
