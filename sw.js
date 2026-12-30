@@ -1,6 +1,9 @@
 /* Service worker SASTRA — membuat situs bisa dibuka tanpa internet.
    Harus berada di folder paling atas (sejajar dengan index.html). */
-const CACHE = 'sastra-v10';
+// Daftar PDF diambil dari karya.js, jadi tidak perlu ditulis ulang di sini.
+importScripts('assets/js/karya.js');
+
+const CACHE = 'sastra-v11';
 
 /* Semua berkas yang disimpan sejak kunjungan pertama.
    Tambahkan di sini setiap kali membuat halaman/berkas baru. */
@@ -59,6 +62,9 @@ self.addEventListener('install', e => {
   e.waitUntil((async () => {
     const cache = await caches.open(CACHE);
     await cache.addAll(BERKAS.map(b => new Request(b, { cache: 'reload' })));
+    // PDF yang salah nama tidak boleh menggagalkan mode offline.
+    await Promise.all(DAFTAR_KARYA.map(k =>
+      cache.add('assets/karya/' + encodeURIComponent(k.file)).catch(() => {})));
     await simpanFont(cache).catch(() => {}); // font gagal tidak membatalkan pemasangan
     await self.skipWaiting();
   })());
