@@ -11,16 +11,18 @@
      model : model sampul bawaan, 1 sampai 5
    ========================================================== */
 var DAFTAR_KARYA = [
-  {
-    judul: 'Contoh Karya',
-    penulis: 'Nama Penulis',
-    kategori: 'Puisi', // Puisi, Prosa, Cerpen, Esai, Monolog, Catatan
-    kutipan: 'Ganti blok ini dengan karya pertamamu.',
-    file: 'contoh.pdf',
-    sampul: '',
-    warna: '',
-    model: ''
-  },
+  /* ==========================================================
+    {
+        judul: 'Contoh Karya',
+        penulis: 'Nama Penulis',
+        kategori: 'Puisi',
+        kutipan: 'Ganti blok ini dengan karya pertamamu.',
+        file: 'contoh.pdf',
+        sampul: '',
+        warna: '',
+        model: ''
+    },
+  ========================================================== */
 ];
 
 (function () {
