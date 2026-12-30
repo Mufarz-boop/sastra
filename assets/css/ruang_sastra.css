@@ -588,3 +588,105 @@ html.sr-ready .sr:not(.is-in) { opacity: 0; transform: translateY(24px); }
   html { scroll-behavior: auto; }
   * { transition-duration: 0.01ms !important; }
 }
+
+
+/* ==========================================================
+   K. KATALOG DAN DETAIL KARYA
+   ========================================================== */
+
+.karya__daftar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.karya__daftar[hidden],
+.karya__detail[hidden],
+#karya-kosong[hidden] {
+  display: none;
+}
+
+.karya__kartu {
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.karya__informasi {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.karya__kategori,
+.karya__format {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.karya__judul {
+  margin: 0;
+}
+
+.karya__penulis,
+.karya__deskripsi {
+  margin: 0;
+}
+
+.karya__baca,
+.karya__kembali,
+.karya__pdf-link {
+  cursor: pointer;
+  font: inherit;
+}
+
+.karya__detail {
+  margin-top: 32px;
+}
+
+.karya__isi {
+  margin-top: 32px;
+}
+
+.karya__teks {
+  white-space: pre-wrap;
+  line-height: 1.9;
+}
+
+.karya__pdf {
+  margin-top: 28px;
+  width: 100%;
+}
+
+.karya__pdf-frame {
+  display: block;
+  width: 100%;
+  height: 760px;
+  border: 0;
+  background: #fff;
+}
+
+.karya__pdf-link {
+  display: inline-block;
+  margin-top: 16px;
+}
+
+.karya__kembali {
+  margin-bottom: 24px;
+}
+
+@media (max-width: 700px) {
+  .karya__daftar {
+    grid-template-columns: 1fr;
+  }
+
+  .karya__kartu {
+    padding: 22px;
+  }
+
+  .karya__pdf-frame {
+    height: 560px;
+  }
+}

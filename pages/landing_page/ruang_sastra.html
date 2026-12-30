@@ -122,15 +122,24 @@
       </div>
     </section>
 
-    <!-- E. KARYA PILIHAN (empty state editorial: belum ada data karya) -->
+    
+    <!-- E. KARYA PILIHAN -->
     <section class="section section--cocoa" id="karya" aria-labelledby="karya-judul">
       <header class="section__head sr">
         <p class="eyebrow">Karya Pilihan</p>
         <h2 class="title" id="karya-judul">Tulisanku.</h2>
-        <p class="section__desc">Setiap tulisan memiliki dunianya sendiri. Temukan cerita, pemikiran, dan perasaan yang dituangkan melalui kata-kata.</p>
+        <p class="section__desc">
+          Setiap tulisan memiliki dunianya sendiri. Temukan cerita,
+          pemikiran, dan perasaan yang dituangkan melalui kata-kata.
+        </p>
       </header>
+      <!-- KATALOG KARYA -->
+      <div class="karya__daftar" id="daftar-karya" aria-live="polite" aria-label="Daftar karya">
+        <!-- Kartu karya akan dimasukkan melalui karya.js -->
+    </div>
 
-      <div class="naskah sr">
+      <!-- EMPTY STATE: DITAMPILKAN JIKA BELUM ADA KARYA -->
+      <div class="naskah sr" id="karya-kosong" hidden>
         <div class="naskah__halaman" aria-hidden="true">
           <span class="naskah__garis naskah__garis--judul"></span>
           <span class="naskah__garis naskah__garis--penulis"></span>
@@ -138,10 +147,19 @@
           <span class="naskah__garis"></span>
           <span class="naskah__garis naskah__garis--pendek"></span>
         </div>
+
         <div class="naskah__teks">
-          <h3 class="naskah__judul">Halaman ini masih menunggu tulisan pertamanya.</h3>
-          <p>Belum ada karya yang dipilih untuk ditampilkan. Ketika karya tersedia, judul, nama penulis, kategori, dan kutipan pengantarnya akan hadir di sini, lengkap dengan tautan untuk membacanya.</p>
-          <ul class="naskah__unsur" aria-label="Informasi yang akan tampil pada setiap karya pilihan">
+          <h3 class="naskah__judul">
+            Halaman ini masih menunggu tulisan pertamanya.
+          </h3>
+
+          <p>
+            Belum ada karya yang dipilih untuk ditampilkan.
+            Ketika karya tersedia, judul, nama penulis, kategori,
+            dan kutipan pengantarnya akan hadir di sini.
+          </p>
+
+          <ul class="naskah__unsur" aria-label="Informasi yang akan tampil pada setiap karya">
             <li>Judul karya</li>
             <li>Nama penulis</li>
             <li>Kategori</li>
@@ -149,6 +167,13 @@
             <li>Tautan baca</li>
           </ul>
         </div>
+      </div>
+
+      <!-- DETAIL KARYA -->
+      <div class="karya__detail" id="detail-karya" hidden aria-label="Detail karya">
+        <!-- Detail teks atau PDF akan ditampilkan melalui JavaScript -->
+        <button type="button" class="karya__kembali" id="kembali-karya">Kembali ke daftar karya</button>
+        <div id="isi-detail-karya"></div>
       </div>
     </section>
 
@@ -179,6 +204,7 @@
     </section>
   </main>
 
+  <script src="../../assets/js/karya.js"></script>
   <script src="../../assets/js/ruang_sastra.js"></script>
   <script src="../../assets/js/offline.js"></script>
 </body>
