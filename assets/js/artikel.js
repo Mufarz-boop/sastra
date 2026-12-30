@@ -227,7 +227,7 @@
     ['Apa itu sains populer?', 'Tulisan tentang ilmu pengetahuan yang dikemas dengan bahasa mudah dipahami orang awam.'],
     ['Bagaimana menulis sains populer tentang pertumbuhan?', 'Mulailah dengan menjelaskan konsep dengan contoh sehari-hari dan menghindari istilah yang tak perlu. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-002-U08'] = 'Sains populer';
-  TOPIK['M-002-U09'] = ['Istilah umum makhluk hidup', 'जीव', '', [
+  TOPIK['M-002-U09'] = ['Biologi', 'जीव', '', [
     ['Apa itu organisme?', 'Organisme adalah makhluk hidup yang mampu menjalankan proses kehidupan.'],
     ['Apa itu sel?', 'Sel merupakan unit struktural dan fungsional terkecil penyusun makhluk hidup.'],
     ['Apa perbedaan uniseluler dan multiseluler?', 'Uniseluler tersusun atas satu sel, sedangkan multiseluler tersusun atas banyak sel.'],
@@ -243,8 +243,7 @@
     ['Apa perbedaan biotik dan abiotik?', 'Biotik adalah komponen hidup, sedangkan abiotik adalah komponen tak hidup dalam lingkungan.'],
     ['Apa itu klasifikasi makhluk hidup?', 'Klasifikasi adalah pengelompokan organisme berdasarkan persamaan dan perbedaan karakteristiknya.'],
     ['Mengapa istilah biologi penting dipelajari?', 'Istilah biologi membantu memahami proses kehidupan, keanekaragaman organisme, dan hubungan makhluk hidup dengan lingkungannya.'],
-    ['Bagaimana menulis sains populer tentang makhluk hidup?', 'Gunakan bahasa sederhana, contoh sehari-hari, dan fakta ilmiah dari sumber tepercaya agar tulisan mudah dipahami dan akurat.']
-    ]];
+    ['Bagaimana menulis sains populer tentang makhluk hidup?', 'Gunakan bahasa sederhana, contoh sehari-hari, dan fakta ilmiah dari sumber tepercaya agar tulisan mudah dipahami dan akurat.']]];
   GENRE['M-002-U09'] = 'Sains populer';
   TOPIK['M-003-U01'] = ['Kepala', 'शिरस्', '', [
     ['Apa saja bagian kepala?', 'Kepala memuat otak, mata, telinga, hidung, dan mulut. Wajah adalah bagian depannya.'],
