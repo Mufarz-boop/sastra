@@ -183,7 +183,8 @@
     {"kode": "M-020-U09", "maha": "M-020", "nama": "Konsep Metafisika"},
     {"kode": "M-020-U10", "maha": "M-020", "nama": "Teori dan Pemikiran Filosofis"}
   ];
-      var ENTRI = [
+    
+  var ENTRI = [
     { jenis: 'Diksi', kata: 'angkasa', maha: 'M-001', upa: 'M-001-U01', kelas: 'Nomina', makna: 'langit; ruang di atas bumi', gender: 'Netral', asal: 'Sanskerta' },
     { jenis: 'Diksi', kata: 'atmosfer', maha: 'M-001', upa: 'M-001-U01', kelas: 'Nomina', makna: 'lapisan udara; suasana', gender: 'Netral', asal: 'Yunani' },
     { jenis: 'Diksi', kata: 'bumantara', maha: 'M-001', upa: 'M-001-U01', kelas: 'Nomina', makna: 'angkasa; langit', gender: 'Netral', asal: 'Sanskerta (via Jawa Kuno)' },
