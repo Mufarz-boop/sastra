@@ -227,6 +227,25 @@
     ['Apa itu sains populer?', 'Tulisan tentang ilmu pengetahuan yang dikemas dengan bahasa mudah dipahami orang awam.'],
     ['Bagaimana menulis sains populer tentang pertumbuhan?', 'Mulailah dengan menjelaskan konsep dengan contoh sehari-hari dan menghindari istilah yang tak perlu. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-002-U08'] = 'Sains populer';
+  TOPIK['M-002-U09'] = ['Istilah umum makhluk hidup', 'जीव', '', [
+    ['Apa itu organisme?', 'Organisme adalah makhluk hidup yang mampu menjalankan proses kehidupan.'],
+    ['Apa itu sel?', 'Sel merupakan unit struktural dan fungsional terkecil penyusun makhluk hidup.'],
+    ['Apa perbedaan uniseluler dan multiseluler?', 'Uniseluler tersusun atas satu sel, sedangkan multiseluler tersusun atas banyak sel.'],
+    ['Apa itu metabolisme?', 'Metabolisme adalah seluruh reaksi kimia dalam tubuh organisme untuk mempertahankan kehidupan.'],
+    ['Apa itu homeostasis?', 'Homeostasis adalah kemampuan organisme mempertahankan kondisi internal tubuh agar relatif stabil.'],
+    ['Apa itu reproduksi?', 'Reproduksi adalah proses biologis untuk menghasilkan keturunan, baik secara seksual maupun aseksual.'],
+    ['Apa perbedaan pertumbuhan dan perkembangan?', 'Pertumbuhan adalah pertambahan ukuran atau jumlah sel, sedangkan perkembangan adalah proses menuju kematangan.'],
+    ['Apa itu adaptasi?', 'Adaptasi adalah karakteristik yang membantu organisme bertahan hidup dan berkembang biak di lingkungannya.'],
+    ['Apa itu respons terhadap rangsangan?', 'Respons adalah kemampuan organisme bereaksi terhadap perubahan lingkungan, seperti daun putri malu yang menutup saat disentuh.'],
+    ['Apa perbedaan autotrof dan heterotrof?', 'Autotrof menghasilkan bahan organik sendiri, sedangkan heterotrof memperoleh bahan organik dari organisme lain.'],
+    ['Apa itu habitat?', 'Habitat adalah tempat alami organisme hidup dan memenuhi kebutuhan hidupnya.'],
+    ['Apa itu ekosistem?', 'Ekosistem adalah kesatuan antara makhluk hidup dan lingkungan tak hidup yang saling berinteraksi.'],
+    ['Apa perbedaan biotik dan abiotik?', 'Biotik adalah komponen hidup, sedangkan abiotik adalah komponen tak hidup dalam lingkungan.'],
+    ['Apa itu klasifikasi makhluk hidup?', 'Klasifikasi adalah pengelompokan organisme berdasarkan persamaan dan perbedaan karakteristiknya.'],
+    ['Mengapa istilah biologi penting dipelajari?', 'Istilah biologi membantu memahami proses kehidupan, keanekaragaman organisme, dan hubungan makhluk hidup dengan lingkungannya.'],
+    ['Bagaimana menulis sains populer tentang makhluk hidup?', 'Gunakan bahasa sederhana, contoh sehari-hari, dan fakta ilmiah dari sumber tepercaya agar tulisan mudah dipahami dan akurat.']
+    ]];
+  GENRE['M-002-U09'] = 'Sains populer';
   TOPIK['M-003-U01'] = ['Kepala', 'शिरस्', '', [
     ['Apa saja bagian kepala?', 'Kepala memuat otak, mata, telinga, hidung, dan mulut. Wajah adalah bagian depannya.'],
     ['Mengapa kepala penting?', 'Banyak organ indra dan pusat kendali tubuh berada di sana, sehingga perlu dilindungi tengkorak.'],
