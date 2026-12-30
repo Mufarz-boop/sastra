@@ -676,6 +676,7 @@ html.sr-ready .sr:not(.is-in) { opacity: 0; transform: translateY(24px); }
 .pembaca__isi { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 20px; }
 .lembar { max-width: 680px; margin: 0 auto 20px; background: #fff; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
 .lembar canvas { display: block; width: 100%; height: 100%; }
+.lembar img { display: block; width: 100%; height: auto; }
 .pembaca__pesan { text-align: center; margin-top: 30vh; }
 .pembaca__pesan a { color: var(--antique-gold); }
 @media (max-width: 600px) {
@@ -685,3 +686,11 @@ html.sr-ready .sr:not(.is-in) { opacity: 0; transform: translateY(24px); }
   .lembar { margin-bottom: 8px; }
 }
 @media (prefers-reduced-motion: reduce) { .karya__sampul { transition: none; } }
+
+/* Karya Word dan teks */
+.naskah-baca { max-width: 680px; margin: 0 auto; padding: clamp(24px, 6vw, 64px); background: #fff; color: #222;
+  font: 1.05rem/1.8 Georgia, serif; overflow-wrap: anywhere; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
+.naskah-baca--teks { white-space: pre-wrap; }
+.naskah-baca p, .naskah-baca ul, .naskah-baca ol, .naskah-baca table { margin-bottom: 1em; }
+.naskah-baca ul, .naskah-baca ol { padding-left: 1.4em; }
+.naskah-baca img { max-width: 100%; height: auto; }

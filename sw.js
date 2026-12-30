@@ -3,7 +3,7 @@
 // Daftar PDF diambil dari karya.js, jadi tidak perlu ditulis ulang di sini.
 importScripts('assets/js/karya.js');
 
-const CACHE = 'sastra-v13';
+const CACHE = 'sastra-v15';
 
 /* Semua berkas yang disimpan sejak kunjungan pertama.
    Tambahkan di sini setiap kali membuat halaman/berkas baru. */
@@ -29,6 +29,7 @@ const BERKAS = [
   'assets/js/ensiklopedia.js',
   'assets/js/karya.js',
   'assets/vendor/pdf.min.mjs',
+  'assets/vendor/mammoth.browser.min.js',
   'assets/vendor/pdf.worker.min.mjs',
   'assets/js/ruang_sastra.js',
   'assets/js/aula_perpustakaan.js',
@@ -66,7 +67,7 @@ self.addEventListener('install', e => {
     await cache.addAll(BERKAS.map(b => new Request(b, { cache: 'reload' })));
     // PDF yang salah nama tidak boleh menggagalkan mode offline.
     const tambahan = DAFTAR_KARYA.flatMap(k => [
-      'assets/karya/' + encodeURIComponent(k.file),
+      ...[].concat(k.file).map(f => 'assets/karya/' + encodeURIComponent(f)),
       ...(k.sampul ? ['assets/sampul/' + encodeURIComponent(k.sampul)] : [])
     ]);
     await Promise.all(tambahan.map(f => cache.add(f).catch(() => {})));

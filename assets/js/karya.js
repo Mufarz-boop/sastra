@@ -4,6 +4,8 @@
                    2) salin satu blok { ... }, di bawah ini
 
    Pilihan untuk tiap karya (boleh dikosongkan):
+     file  : pdf, docx, txt, jpg, jpeg, png, webp, gif, avif, atau bmp di assets/karya/
+             beberapa gambar: ['hal1.jpg', 'hal2.jpg']
      sampul: nama gambar di assets/sampul/  (rasio 2:3, mis. 800x1200)
      warna : warna sampul bawaan, mis. '#1F4E5F'
      model : model sampul bawaan, 1 sampai 5
@@ -70,7 +72,7 @@ var DAFTAR_KARYA = [
     info.textContent = '';
     isi.textContent = '';
     var p = buat('p', 'pembaca__pesan', 'Karya belum bisa ditampilkan. ', isi);
-    var a = buat('a', '', 'Buka file PDF', p);
+    var a = buat('a', '', 'Buka file', p);
     a.href = url;
     a.target = '_blank';
     a.rel = 'noopener';
@@ -126,6 +128,68 @@ var DAFTAR_KARYA = [
     }
   }
 
+  function lihatGambar(daftar, namaKarya) {
+    var nomor = giliran;
+    isi.textContent = '';
+    daftar.forEach(function (alamat, i) {
+      var lembar = buat('div', 'lembar', '', isi);
+      lembar.dataset.hal = i + 1;
+      var img = buat('img', '', '', lembar);
+      img.alt = namaKarya + ', halaman ' + (i + 1);
+      img.onload = function () { if (nomor === giliran) posisi(); };
+      img.onerror = function () { if (nomor === giliran) gagal(alamat); };
+      img.src = alamat;
+    });
+  }
+
+  async function ambil(url) {
+    var res = await fetch(url);
+    if (!res.ok) throw new Error(res.status);
+    return res;
+  }
+
+  async function bacaTeks(url) {
+    var nomor = giliran;
+    try {
+      var teksKarya = await (await ambil(url)).text();
+      if (nomor !== giliran) return;
+      isi.textContent = '';
+      buat('article', 'naskah-baca naskah-baca--teks', teksKarya, isi);
+    } catch (e) {
+      if (nomor === giliran) gagal(url);
+    }
+  }
+
+  var pemuatWord = null;
+  function muatWord() {
+    if (!pemuatWord) pemuatWord = new Promise(function (siap, batal) {
+      var el = buat('script', '', '', document.head);
+      el.onload = siap;
+      el.onerror = function () { pemuatWord = null; el.remove(); batal(); };
+      el.src = new URL('../vendor/mammoth.browser.min.js', skrip).href;
+    });
+    return pemuatWord;
+  }
+
+  async function bacaWord(url) {
+    var nomor = giliran;
+    try {
+      await muatWord();
+      var data = await (await ambil(url)).arrayBuffer();
+      var hasil = await window.mammoth.convertToHtml({ arrayBuffer: data });
+      if (nomor !== giliran) return;
+      var dok = new DOMParser().parseFromString(hasil.value, 'text/html');
+      dok.querySelectorAll('a[href]').forEach(function (a) {
+        if (!/^(https?:|mailto:|#)/i.test(a.getAttribute('href'))) a.removeAttribute('href');
+      });
+      isi.textContent = '';
+      var artikel = buat('article', 'naskah-baca', '', isi);
+      artikel.append.apply(artikel, Array.from(dok.body.childNodes));
+    } catch (e) {
+      if (nomor === giliran) gagal(url);
+    }
+  }
+
   function posisi() {
     var semua = isi.querySelectorAll('.lembar');
     if (!semua.length) return;
@@ -143,7 +207,9 @@ var DAFTAR_KARYA = [
   var WARNA = ['#6E2F3A', '#27496D', '#7A4A1E', '#44553A', '#4B3560', '#2B2F33', '#8A3B2B', '#1F5C5A'];
 
   DAFTAR_KARYA.forEach(function (k, urutan) {
-    var url = '../../assets/karya/' + encodeURIComponent(k.file);
+    var berkas = [].concat(k.file).map(function (f) { return '../../assets/karya/' + encodeURIComponent(f); });
+    var url = berkas[0];
+    var berupaGambar = /\.(jpe?g|png|webp|gif|avif|bmp)$/i.test(url);
     var kartu = buat('li', 'karya', '', rak);
     var a = buat('a', 'karya__tautan', '', kartu);
     a.href = url;
@@ -183,7 +249,10 @@ var DAFTAR_KARYA = [
       document.documentElement.style.overflow = 'hidden';
       dialog.showModal();
       isi.scrollTop = 0;
-      baca(url);
+      if (berupaGambar) lihatGambar(berkas, k.judul);
+      else if (/\.docx$/i.test(url)) bacaWord(url);
+      else if (/\.txt$/i.test(url)) bacaTeks(url);
+      else baca(url);
     });
   });
 
