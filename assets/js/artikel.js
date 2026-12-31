@@ -1249,164 +1249,204 @@
 
   var KARYA = {
     'M-001': {
-      judul: 'Rumah Tanpa Dinding',
+      judul: 'Surat dari Sebuah Sungai',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Gunung tidak pernah bertanya siapa aku,
-            sungai tak meminta nama.
-            Aku pulang ke rimbun dan batu,
-            dan diterima sebagai sesama.`
-          },
+      teks: `Untukmu yang tinggal di tepiku,
+        Dulu kau datang membawa timba dan tawa. Sekarang kau sering datang membawa kantong sampah, lalu bergegas pergi.
+        Aku tidak marah, hanya lelah. Ikan-ikanku sudah lama bertanya kapan air akan jernih lagi.
+        Datanglah Minggu pagi. Ambil satu saja yang bukan milikku.
+        Salam, Sungai di belakang rumahmu`
+    },
     'M-002': {
-      judul: 'Yang Bernapas',
+      judul: 'Catatan Harian Sebutir Ragi',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Di sehelai daun, di setetes rawa,
-            ada yang makan, tumbuh, dan berbiak.
-            Sekecil apa pun ia bergerak,
-            hidup sedang bekerja di sana.`
-          },
+      teks: `Pukul 06.00. Aku dibangunkan air hangat dan sejumput gula. Sarapan yang layak.
+        Pukul 06.15. Aku mulai bernapas. Gelembung di mana-mana.
+        Pukul 07.00. Keluargaku bertambah. Adonan ini terasa sempit.
+        Pukul 08.30. Panas sekali. Kurasa tugasku selesai.
+        Pukul 09.00. (Halaman ini berbau roti.)`
+    },
     'M-003': {
-      judul: 'Peta di Dalam Kulit',
+      judul: 'Rapat Darurat Anggota Tubuh',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Jantung mengetuk tanpa disuruh,
-            tulang berdiri tanpa mengeluh.
-            Kubawa tubuh ke mana-mana,
-            jarang kuucapkan terima kasih padanya.`
-          },
+      teks: `OTAK: Rapat dibuka. Ada keluhan?
+        MATA: Sudah lewat tengah malam, saya masih disuruh menatap layar.
+        PUNGGUNG: Saya melengkung sejak sore.
+        JANTUNG: Saya tidak bisa cuti, jadi tolong jangan tambah kopi.
+        OTAK: Baik. Usul?
+        SEMUA: Tidur!
+        OTAK: (menguap) Disetujui.`
+    },
     'M-004': {
-      judul: 'Pasar di Kepala',
+      judul: 'Kunci yang Hilang',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Gagasan datang menawar harga,
-            ingatan membuka lapak lama.
-            Aku berjalan di antara riuhnya,
-            memilih satu yang patut dibawa.`
-          },
+      teks: `Sinta yakin kuncinya dicuri. Pintu tidak rusak, dompet utuh, tetapi kunci lenyap.
+        Ia duduk dan menyusun ulang pagi itu: membuka pintu, menerima paket, menaruh sayur di kulkas.
+        Ia berdiri, membuka kulkas, lalu tertawa. Di samping kangkung, kuncinya kedinginan.`
+    },
     'M-005': {
-      judul: 'Tamu',
+      judul: 'Pesan yang Tidak Jadi Dikirim',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Marah mengetuk keras-keras,
-            sedih masuk tanpa suara.
-            Kusilakan semua duduk sebentar,
-            tak satu pun kuserahi kunci rumah.`
-          },
+      teks: `21.02  "Kamu selalu begitu!" (dihapus)
+        21.04  "Terserah." (dihapus)
+        21.10  "Aku kecewa karena kamu tidak datang." (belum dikirim)
+        21.17  "Aku kecewa karena kamu tidak datang. Kamu baik-baik saja?" (terkirim)
+        21.18  "Maaf. Ibuku masuk rumah sakit."`
+    },
     'M-006': {
-      judul: 'Jembatan Bambu',
+      judul: 'Berita Kampung: Jembatan Berdiri Lagi',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Ketika jembatan desa roboh, tak seorang pun sanggup membangunnya sendirian.
-            Pak Darma membawa bambu, Bu Sari menanak nasi, anak-anak mengantar air.
-            Tiga hari kemudian jembatan berdiri lagi, dan semua menyebutnya "jembatan kita".`
-          },
+      teks: `SUKAMAJU (rekaan). Jembatan bambu yang roboh pekan lalu kini bisa dilalui kembali setelah tiga hari kerja bakti.
+        Warga berbagi tugas: ada yang menebang bambu, memasak, dan mengatur anak-anak.
+        "Kalau sendirian, saya cuma bisa melihat," kata Pak Darma, salah seorang warga.`
+    },
     'M-007': {
-      judul: 'Meja Makan',
+      judul: 'Resep Sarapan Keluarga Kami',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Kursi Ayah berderit,
-            sendok Adik jatuh lagi,
-            Ibu tertawa dari dapur.
-            Kelak bunyi-bunyi ini yang kucari.`
-          },
+      teks: `Bahan: satu Ayah yang belum bangun betul, satu Ibu yang mencari kaus kaki, dua anak yang berebut kursi.
+        Cara membuat:
+        1. Panaskan suasana dengan alarm.
+        2. Masukkan nasi goreng.
+        3. Aduk dengan cerita semalam.
+        4. Sajikan sebelum semua berangkat. Tidak bisa dihangatkan ulang.`
+    },
     'M-008': {
-      judul: 'Siapa di Cermin',
+      judul: 'Formulir Perkenalan',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Aku anak dari sebuah kampung,
-            penutur bahasa ibuku,
-            juga mimpi yang belum bernama.
-            Cermin hanya tahu sebagian.`
-          },
+      teks: `Nama: Laras (kata Nenek artinya selaras)
+        Asal: kota kelahiran, kampung Ibu, atau kamar kos? Kolomnya hanya satu.
+        Pekerjaan: karyawan. Malam hari: pelukis.
+        Ciri khusus: tertawa seperti Ayah.
+        Keterangan: formulir ini terlalu kecil.`
+    },
     'M-009': {
-      judul: 'Dua Lampu',
+      judul: 'Dua Pagar',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Di seberang jalan orang berdoa dengan caranya,
-            di rumah ini kami dengan cara kami.
-            Malam tidak bertengkar
-            karena ada dua lampu menyala.`
-          },
+      teks: `Saat keluarga Made bersiap sembahyang, Pak Yusuf menawarkan halamannya untuk parkir tamu.
+        Sebulan kemudian, saat Lebaran, Bu Made datang membawa buah dan membantu menata kursi.
+        Anak-anak mereka tidak pernah heran. Bagi mereka, begitulah gunanya tetangga.`
+    },
     'M-010': {
-      judul: 'Sumur',
+      judul: 'Wawancara dengan Tukang Sepeda',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Makin dalam kutimba,
-            makin kutahu dalamnya sumur.
-            Seember air di tanganku,
-            selebihnya masih tanya.`
-          },
+      teks: `Tanya: Bagaimana Bapak tahu rantainya bermasalah?
+        Jawab: Dari bunyinya.
+        Tanya: Bunyi seperti apa?
+        Jawab: Ya... bunyi yang salah.
+        Tanya: Bisa diajarkan?
+        Jawab: Bisa. Duduk di sini tiga bulan.`
+    },
     'M-011': {
-      judul: 'Tenun Nenek',
+      judul: 'Pidato di Malam Pentas Desa',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Benang merah dari cerita lama,
-            benang hitam dari musim sukar.
-            Nenek menenun tanpa terburu,
-            aku belajar memegang ujungnya.`
-          },
+      teks: `Bapak, Ibu, dan adik-adik,
+        Gamelan di panggung ini lebih tua daripada saya. Ada bilah yang retak, ada yang baru diganti.
+        Begitulah budaya: dirawat, diperbaiki, lalu dimainkan lagi.
+        Jadi kalau nanti adik-adik salah pukul, teruskan saja. Yang berbahaya bukan nada keliru, melainkan panggung yang sepi.`
+    },
     'M-012': {
-      judul: 'Kata Pertama',
+      judul: 'Salah Paham di Warung',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Sebelum pandai membaca dunia,
-            aku memanggil: "Ibu."
-            Satu kata kecil,
-            dan seseorang datang.`
-          },
+      teks: `PEMBELI: Bu, ada bisa?
+        PENJUAL: Bisa apa, Mas?
+        PEMBELI: Bukan "dapat". Bisa... racun ular. Buat tugas sekolah adik saya.
+        PENJUAL: Walah. Di sini adanya kopi.
+        PEMBELI: Ya sudah, kopi. Bisa?
+        PENJUAL: Kalau itu, bisa.`
+    },
     'M-013': {
-      judul: 'Jam Dinding',
+      judul: 'Kapsul Waktu',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Detiknya tidak berlari,
-            tidak juga menunggu.
-            Aku yang kadang tertinggal
-            di hari yang sudah lewat.`
-          },
+      teks: `Halo, aku yang berumur tiga puluh tahun.
+        Hari ini aku sepuluh tahun. Pohon mangga di depan rumah setinggi jendela.
+        Apakah sekarang sudah setinggi atap? Apakah kamu masih takut gelap?
+        Kalau Nenek masih ada, peluk dia sebelum membaca lanjutannya.`
+    },
     'M-014': {
-      judul: 'Garis di Peta',
+      judul: 'Catatan Perjalanan: Turun di Halte Terakhir',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Jariku menyeberang laut dalam sekejap,
-            mendaki gunung tanpa lelah.
-            Baru ketika kakiku berangkat,
-            kutahu jauh itu punya bau tanah.`
-          },
+      teks: `Di peta, jarak itu hanya seruas jari. Nyatanya dua jam naik angkutan yang penuh karung bawang.
+        Udara berubah dingin di tikungan ketujuh. Sawah berganti kebun, logat penumpang ikut berganti.
+        Sopirnya menunjuk bukit: "Kampung saya di balik itu." Peta saya tidak mencatatnya.`
+    },
     'M-015': {
-      judul: 'Cangkir Retak',
+      judul: 'Iklan Barang Bekas',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Ia tanah yang dibakar,
-            berat di telapak, hangat di bibir.
-            Retaknya tipis,
-            menyimpan seribu pagi.`
-          },
+      teks: `DIJUAL: satu kursi kayu jati.
+        Kondisi: satu kaki pernah patah, sudah disambung.
+        Bonus: goresan tinggi badan tiga anak.
+        Harga: ...
+        Catatan penjual: maaf, iklan dibatalkan. Saya baru membaca ulang bagian bonus.`
+    },
     'M-016': {
-      judul: 'Jejak',
+      judul: 'Laporan Pengamatan Kucing',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Kata bisa rapi disusun,
-            langkah lebih jujur bercerita.
-            Di tanah basah belakang rumah
-            tertulis ke mana aku pergi.`
-          },
+      teks: `Subjek: Mochi.
+        07.00 Mengeong di dekat mangkuk. Diberi makan.
+        07.05 Mengeong lagi di dekat mangkuk yang masih penuh.
+        09.00 Menjatuhkan pulpen sambil menatap pengamat.
+        Kesimpulan sementara: pengamat juga sedang diamati, dan dilatih.`
+    },
     'M-017': {
-      judul: 'Menghitung Bintang',
+      judul: 'Teka-teki Kue Ulang Tahun',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`"Sudah berapa?" tanya Ayah.
-            "Seratus," jawab Nara, lalu menguap.
-            "Masih ada lagi?"
-            "Masih. Angkanya juga tidak habis-habis, Yah."`
-          },
+      teks: `Ibu memotong kue menjadi 8 bagian sama besar. Dito makan 2 potong, Rani 1 potong, Ayah 1 potong.
+        "Sisanya separuh," kata Dito.
+        Rani menggeleng saat membuka kulkas: satu potong dari sisa itu sudah hilang.
+        Berapa bagian yang masih ada? Dan mengapa ada krim di kumis Ayah?
+        (Jawaban: 3/8.)`
+    },
     'M-018': {
-      judul: 'Dua Bersaudara',
+      judul: 'Rapor dari Seorang Adik',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Raka bicara sebelum berpikir, Rani berpikir lama sebelum bicara.
-            Saat kucing mereka hilang, Raka berkeliling memanggil, Rani menelusuri jejaknya.
-            Kucing itu ditemukan sebelum magrib, oleh mereka berdua.`
-          },
+      teks: `Nama yang dinilai: Kak Bima.
+        Kesabaran: B (turun kalau lapar).
+        Kejujuran: A (mengaku menghabiskan keripikku).
+        Keberanian: C (kalah dengan kecoak).
+        Kebaikan: A+ (diam-diam memperbaiki sepedaku).
+        Saran wali kelas: pertahankan, dan ganti keripikku.`
+    },
     'M-019': {
-      judul: 'Rantai Pagi',
+      judul: 'Berkas Kasus: Lantai Basah',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`Ayam berkokok, Ibu terjaga,
-            api dinyalakan, air mendidih.
-            Tetapi matahari terbit
-            bukan karena ayam memanggilnya.`
-          },
+      teks: `Kejadian: lantai dapur tergenang pukul 06.00.
+        Tersangka pertama: kucing, karena berada di lokasi. Dibebaskan, keempat kakinya kering.
+        Tersangka kedua: hujan. Gugur, langit cerah semalaman.
+        Temuan: pintu kulkas terbuka, bunga es mencair.
+        Siapa yang lupa menutupnya? Penyidik mendadak ingin menghentikan kasus.`
+    },
     'M-020': {
-      judul: 'Pertanyaan Murid',
+      judul: 'Obrolan di Teras',
       pengarang: 'Contoh buatan Claude (AI)',
-      teks:`"Guru, apa jawaban hidup ini?"
-            Sang guru menuang teh, lalu bertanya,
-            "Mengapa kau ingin tahu?"
-            Murid itu diam, dan pelajaran dimulai.`
-          },
-        };
+      teks: `"Kek, sapu itu kalau gagangnya diganti, masih sapu yang sama?"
+        "Masih."
+        "Lalu ijuknya diganti juga?"
+        Kakek berpikir lama. "Kalau gagang dan ijuk lamanya kupasang lagi jadi satu, yang mana sapuku?"
+        "Lho, aku yang bertanya, Kek."
+        "Sekarang kita berdua."`
+    }
+  };
+
+  GENRE['M-001'] = 'Surat';
+  GENRE['M-002'] = 'Catatan harian';
+  GENRE['M-003'] = 'Drama mini';
+  GENRE['M-004'] = 'Cerita mini';
+  GENRE['M-005'] = 'Cerita lewat pesan';
+  GENRE['M-006'] = 'Berita rekaan';
+  GENRE['M-007'] = 'Resep jenaka';
+  GENRE['M-008'] = 'Formulir naratif';
+  GENRE['M-009'] = 'Cerita pendek';
+  GENRE['M-010'] = 'Wawancara';
+  GENRE['M-011'] = 'Pidato';
+  GENRE['M-012'] = 'Dialog komedi';
+  GENRE['M-013'] = 'Surat untuk masa depan';
+  GENRE['M-014'] = 'Catatan perjalanan';
+  GENRE['M-015'] = 'Iklan baris';
+  GENRE['M-016'] = 'Laporan pengamatan';
+  GENRE['M-017'] = 'Teka-teki naratif';
+  GENRE['M-018'] = 'Rapor jenaka';
+  GENRE['M-019'] = 'Kisah detektif';
+  GENRE['M-020'] = 'Dialog filosofis';
 
   var SIMPAN = 'artikel-wiki'; // tidak ikut terhapus saat versi sw.js dinaikkan
   var LEWATI = /^(referensi|pranala luar|lihat (pula|juga)|daftar pustaka|catatan( kaki)?|bacaan lanjutan|rujukan|sumber)$/i;
