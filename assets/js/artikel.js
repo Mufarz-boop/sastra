@@ -385,12 +385,12 @@
     ['Apa itu kisah kepahlawanan?', 'Cerita tentang tokoh yang menghadapi bahaya demi sesuatu yang luhur.'],
     ['Bagaimana menulis kisah kepahlawanan tentang keberanian?', 'Mulailah dengan menunjukkan tokoh yang takut tetapi tetap bertindak. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-005-U06'] = 'Kisah kepahlawanan';
-  TOPIK['M-005-U07'] = ['Kedamaian batin', 'शान्ति', '', [
-    ['Apa itu kedamaian batin?', 'Keadaan hati yang tenang, tidak terguncang oleh gejolak di sekitar.'],
-    ['Bagaimana mencapainya?', 'Berbagai tradisi mengajarkan meditasi, doa, napas teratur, dan perenungan.'],
-    ['Mengapa dicari?', 'Ketenangan membantu berpikir jernih dan mengurangi stres.'],
+  TOPIK['M-005-U07'] = ['Perdamaian', 'शान्ति', '', [
+    ['Apa itu perdamaian?', 'Keadaan selaras tanpa permusuhan dan kekerasan. Dalam arti sempit, damai berarti tidak ada perang.'],
+    ['Apa hubungannya dengan keadilan?', 'Damai bukan sekadar tidak ada pertikaian terbuka. Selama satu kelompok masih ditekan kelompok lain, kedamaian belum terwujud.'],
+    ['Apa itu kedamaian batin?', 'Ketenangan di dalam diri, yang menurut sebagian orang dapat dirasakan bahkan di tengah keadaan yang bergejolak.'],
     ['Apa itu sastra kontemplatif?', 'Tulisan tenang yang mengajak merenung tentang makna hidup.'],
-    ['Bagaimana menulis sastra kontemplatif tentang kedamaian batin?', 'Mulailah dengan menulis dengan kalimat pendek dan hening, lalu membiarkan pembaca menyimpulkan. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
+    ['Bagaimana menulis sastra kontemplatif tentang perdamaian?', 'Mulailah dari satu saat yang hening, tulis dengan kalimat pendek, lalu biarkan pembaca menyimpulkan sendiri. Kaitkan dengan fakta dari artikel di atas supaya tulisannya tidak mengada-ada.']]];
   GENRE['M-005-U07'] = 'Sastra kontemplatif';
   TOPIK['M-005-U08'] = ['Keinginan', 'इच्छा', '', [
     ['Apa itu keinginan?', 'Dorongan untuk memperoleh atau mencapai sesuatu.'],
@@ -469,12 +469,12 @@
     ['Apa itu drama keluarga?', 'Kisah tentang hubungan dan konflik dalam keluarga.'],
     ['Bagaimana menulis drama keluarga tentang saudara kandung?', 'Mulailah dengan menulis kebiasaan keluarga yang khas dan konflik yang akrab. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-007-U03'] = 'Drama keluarga';
-  TOPIK['M-007-U04'] = ['Kakek dan nenek', 'पितामह', '', [
-    ['Siapa kakek dan nenek?', 'Orang tua dari ayah atau ibu seseorang.'],
-    ['Apa peran mereka?', 'Sering menjadi pengasuh, penyampai cerita, dan penghubung dengan tradisi keluarga.'],
-    ['Mengapa muncul dalam cerita anak?', 'Mereka dikenal sebagai sumber dongeng, nasihat, dan kehangatan.'],
+  TOPIK['M-007-U04'] = ['Kakek', 'पितामह', '', [
+    ['Siapa kakek dan nenek?', 'Kakek adalah ayah dari orang tua kita, sedangkan nenek adalah ibu dari orang tua kita. Setiap orang punya dua kakek dan dua nenek kandung.'],
+    ['Apa saja sebutan kakek di Indonesia?', 'Beragam menurut daerah, misalnya Engkong (Betawi), Mbah atau Eyang (Jawa), Aki (Sunda), dan Ompung (Batak).'],
+    ['Apa peran kakek dan nenek?', 'Sering menjadi pengasuh, penyampai cerita, dan penghubung dengan tradisi keluarga.'],
     ['Apa itu cerita anak?', 'Cerita yang disusun agar menarik dan sesuai usia anak.'],
-    ['Bagaimana menulis cerita anak tentang kakek dan nenek?', 'Mulailah dengan memakai kalimat sederhana, tokoh dekat anak, dan pesan lembut. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
+    ['Bagaimana menulis cerita anak tentang kakek dan nenek?', 'Mulailah dengan kalimat sederhana, tokoh yang dekat dengan anak, dan pesan lembut. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-007-U04'] = 'Cerita anak';
   TOPIK['M-007-U05'] = ['Kekerabatan', 'बन्धु', '', [
     ['Apa itu kekerabatan?', 'Hubungan antarorang yang berasal dari keturunan, perkawinan, atau pengangkatan.'],
@@ -588,12 +588,12 @@
     ['Apa itu kisah perumpamaan?', 'Cerita singkat yang mengandung ajaran lewat kiasan.'],
     ['Bagaimana menulis kisah perumpamaan tentang etika?', 'Mulailah dengan memilih kisah sederhana yang kiasannya jelas. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-009-U06'] = 'Kisah perumpamaan';
-  TOPIK['M-009-U07'] = ['Hukum agama', 'धर्मशास्त्र', '', [
-    ['Apa itu hukum agama?', 'Aturan yang bersumber dari ajaran agama tentang ibadah, perilaku, dan hubungan sosial.'],
+  TOPIK['M-009-U07'] = ['Hukum', 'धर्मशास्त्र', '', [
+    ['Apa itu hukum agama?', 'Sistem hukum yang berdasarkan ketentuan agama tertentu, biasanya bersumber dari kitab suci.'],
     ['Apa cakupannya?', 'Ada yang mengatur ibadah, ada pula yang mengatur keluarga, ekonomi, atau pidana, tergantung tradisinya.'],
-    ['Bagaimana hukum agama dipahami?', 'Para ulama atau pemuka agama menafsirkannya sehingga bisa terdapat beragam mazhab.'],
+    ['Bagaimana kedudukannya di Indonesia?', 'Hukum di Indonesia bersifat campuran. Selain hukum warisan Eropa, ada hukum adat dan hukum agama, terutama hukum Islam untuk urusan seperti perkawinan dan warisan.'],
     ['Apa itu tafsir dan ulasan?', 'Tulisan yang menjelaskan dan menimbang makna suatu teks.'],
-    ['Bagaimana menulis tafsir dan ulasan tentang hukum agama?', 'Mulailah dengan mengutip bagian teks, lalu jelaskan beserta sumber penafsir. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
+    ['Bagaimana menulis tafsir dan ulasan tentang hukum agama?', 'Mulailah dengan mengutip bagian teks, lalu jelaskan beserta sumber penafsirnya. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-009-U07'] = 'Tafsir dan ulasan';
   TOPIK['M-009-U08'] = ['Kehidupan setelah kematian', 'परलोक', '', [
     ['Apa itu kehidupan setelah kematian?', 'Gagasan bahwa sesuatu tetap ada atau berlanjut setelah kematian jasmani.'],
@@ -763,10 +763,10 @@
     ['Apa itu esai bahasa?', 'Esai tentang bahasa, pemakaiannya, dan perubahannya.'],
     ['Bagaimana menulis esai bahasa tentang semantik?', 'Mulailah dengan mengambil contoh nyata pemakaian bahasa lalu telaah maknanya. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-012-U08'] = 'Esai bahasa';
-  TOPIK['M-013-U01'] = ['Satuan waktu', 'क्षण', '', [
-    ['Apa saja satuan waktu?', 'Detik, menit, jam, hari, minggu, bulan, dan tahun, dengan detik sebagai satuan dasar dalam sistem SI.'],
-    ['Dari mana pembagian waktu berasal?', 'Dari gerak Bumi dan Bulan serta tradisi, seperti pembagian hari menjadi 24 jam.'],
-    ['Mengapa perlu satuan baku?', 'Agar pengukuran waktu sama di semua tempat.'],
+  TOPIK['M-013-U01'] = ['Detik', 'क्षण', '', [
+    ['Apa itu detik?', 'Satuan pokok waktu dalam Sistem Satuan Internasional (SI), dengan lambang s.'],
+    ['Apa hubungannya dengan satuan lain?', 'Enam puluh detik menjadi satu menit, 3.600 detik menjadi satu jam, dan 86.400 detik menjadi satu hari.'],
+    ['Mengapa perlu satuan baku?', 'Agar pengukuran waktu sama di semua tempat. Kini detik ditetapkan berdasarkan getaran atom sesium.'],
     ['Apa itu artikel pengetahuan?', 'Tulisan informatif yang menjelaskan suatu pengetahuan dasar.'],
     ['Bagaimana menulis artikel pengetahuan tentang satuan waktu?', 'Mulailah dengan menjelaskan dari yang paling dasar disertai contoh. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-013-U01'] = 'Artikel pengetahuan';
@@ -805,9 +805,9 @@
     ['Apa itu fiksi sejarah?', 'Fiksi yang berlatar masa lalu dan memadukan fakta dengan rekaan.'],
     ['Bagaimana menulis fiksi sejarah tentang zaman?', 'Mulailah dengan menelusuri latar zaman dengan cermat sebelum menghadirkan tokoh rekaan. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-013-U06'] = 'Fiksi sejarah';
-  TOPIK['M-013-U07'] = ['Durasi', 'अवधि', '', [
+  TOPIK['M-013-U07'] = ['Jam', 'अवधि', '', [
     ['Apa itu durasi?', 'Lama berlangsungnya suatu peristiwa atau keadaan.'],
-    ['Bagaimana mengukurnya?', 'Dengan satuan waktu seperti detik, menit, atau tahun.'],
+    ['Apa beda jam dan pukul?', 'Jam menyatakan lamanya, misalnya belajar selama dua jam. Pukul menyatakan saat, misalnya berangkat pukul 06.00.'],
     ['Apakah waktu terasa sama?', 'Persepsi manusia tentang lamanya waktu dapat berbeda dari ukuran jam.'],
     ['Apa itu puisi reflektif?', 'Puisi yang mengajak merenungkan waktu dan kehidupan.'],
     ['Bagaimana menulis puisi reflektif tentang durasi?', 'Mulailah dengan memilih satu perenungan lalu ungkapkan dengan sederhana. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
@@ -875,10 +875,10 @@
     ['Apa itu catatan perjalanan?', 'Tulisan tentang pengalaman menempuh dan menemukan tempat.'],
     ['Bagaimana menulis catatan perjalanan tentang jarak?', 'Mulailah dengan mencatat detail indra dan perjumpaan dengan orang setempat. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-014-U08'] = 'Catatan perjalanan';
-  TOPIK['M-015-U01'] = ['Perabot', 'आसन', '', [
-    ['Apa saja benda rumah tangga?', 'Perlengkapan seperti meja, kursi, tempat tidur, dan peralatan dapur.'],
-    ['Bagaimana berkembang?', 'Bentuk dan bahannya berubah sesuai teknologi dan kebiasaan.'],
-    ['Mengapa benda menyimpan cerita?', 'Benda sehari-hari membawa kenangan dan jejak keluarga.'],
+  TOPIK['M-015-U01'] = ['Perabotan', 'आसन', '', [
+    ['Apa itu perabot?', 'Perabot atau mebel adalah perlengkapan rumah seperti kursi, meja, dan lemari, yang dipakai untuk duduk, berbaring, atau menyimpan barang.'],
+    ['Dari mana kata "mebel"?', 'Dari bahasa Belanda meubel, seakar dengan kata Inggris movable yang berarti bisa dipindahkan.'],
+    ['Di mana pusat mebel ukir Indonesia?', 'Jepara dikenal sebagai pusat mebel ukir dengan ragam hias yang khas.'],
     ['Apa itu esai deskriptif?', 'Esai yang melukiskan benda atau keadaan secara rinci.'],
     ['Bagaimana menulis esai deskriptif tentang perabot?', 'Mulailah dengan memilih detail yang paling khas dan menyusunnya teratur. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-015-U01'] = 'Esai deskriptif';
@@ -938,12 +938,12 @@
     ['Apa itu esai deskriptif?', 'Esai yang melukiskan benda atau keadaan secara rinci.'],
     ['Bagaimana menulis esai deskriptif tentang barang?', 'Mulailah dengan memilih detail yang paling khas dan menyusunnya teratur. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-015-U09'] = 'Esai deskriptif';
-  TOPIK['M-016-U01'] = ['Aktivitas fisik', 'व्यायाम', '', [
-    ['Apa itu aktivitas fisik?', 'Gerakan tubuh oleh otot yang membutuhkan tenaga, seperti berjalan, berlari, dan berenang.'],
+  TOPIK['M-016-U01'] = ['Latihan fisik', 'व्यायाम', '', [
+    ['Apa itu latihan fisik?', 'Aktivitas yang dilakukan untuk meningkatkan atau memelihara kebugaran tubuh, seperti berjalan, berlari, dan berenang.'],
     ['Apa manfaatnya?', 'Menjaga kebugaran, jantung, dan suasana hati.'],
     ['Berapa banyak yang dianjurkan?', 'Lembaga kesehatan menganjurkan kegiatan rutin menurut usia. Konsultasikan kepada tenaga kesehatan bila ragu.'],
     ['Apa itu petualangan?', 'Cerita yang penuh perjalanan dan tantangan.'],
-    ['Bagaimana menulis petualangan tentang aktivitas fisik?', 'Mulailah dengan memberi tokoh tujuan, rintangan, dan keputusan. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
+    ['Bagaimana menulis petualangan tentang latihan fisik?', 'Mulailah dengan memberi tokoh tujuan, rintangan, dan keputusan. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-016-U01'] = 'Petualangan';
   TOPIK['M-016-U02'] = ['Pekerjaan', 'कार्य', '', [
     ['Apa itu pekerjaan?', 'Kegiatan yang dilakukan untuk menghasilkan barang atau jasa, biasanya dengan imbalan.'],
@@ -952,7 +952,7 @@
     ['Apa itu feature profesi?', 'Tulisan mendalam tentang pekerjaan dan pelakunya.'],
     ['Bagaimana menulis feature profesi tentang pekerjaan?', 'Mulailah dengan mengikuti satu hari pekerja dan menulis prosesnya. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-016-U02'] = 'Feature profesi';
-  TOPIK['M-016-U03'] = ['Pekerjaan rumah tangga', 'गृह', '', [
+  TOPIK['M-016-U03'] = ['Tata gerha', 'गृह', '', [
     ['Apa itu pekerjaan rumah tangga?', 'Kegiatan merawat rumah, seperti memasak, membersihkan, dan mengurus keluarga.'],
     ['Mengapa sering tak terlihat?', 'Karena tidak dibayar, padahal nilainya besar.'],
     ['Bagaimana pembagiannya?', 'Berbeda tiap keluarga dan zaman.'],
@@ -1022,9 +1022,9 @@
     ['Apa itu panduan belajar?', 'Tulisan yang menuntun pembaca mempelajari suatu konsep.'],
     ['Bagaimana menulis panduan belajar tentang pecahan?', 'Mulailah dengan menyusun dari mudah ke sulit disertai contoh. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-017-U03'] = 'Panduan belajar';
-  TOPIK['M-017-U04'] = ['Kelipatan', 'गुणन', '', [
-    ['Apa itu kelipatan?', 'Hasil perkalian suatu bilangan dengan bilangan asli.'],
-    ['Apa itu KPK?', 'Kelipatan persekutuan terkecil dari dua bilangan.'],
+  TOPIK['M-017-U04'] = ['Kelipatan (matematika)', 'गुणन', '', [
+    ['Apa itu kelipatan?', 'Hasil kali suatu bilangan dengan bilangan bulat.'],
+    ['Apa itu KPK?', 'Kelipatan persekutuan terkecil, yaitu bilangan bulat positif terkecil yang habis dibagi kedua bilangan.'],
     ['Mengapa berguna?', 'Untuk menyamakan penyebut, menjadwalkan, dan memecahkan teka-teki hitungan.'],
     ['Apa itu teka-teki naratif?', 'Cerita yang berisi teka-teki untuk dipecahkan pembaca.'],
     ['Bagaimana menulis teka-teki naratif tentang kelipatan?', 'Mulailah dengan menyisipkan petunjuk dan menyembunyikan jawabannya. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
@@ -1071,10 +1071,10 @@
     ['Apa itu prosa deskriptif?', 'Prosa yang melukiskan ciri sesuatu secara rinci.'],
     ['Bagaimana menulis prosa deskriptif tentang bentuk?', 'Mulailah dengan menggambarkan dengan kata kerja dan benda nyata, bukan kata sifat yang umum. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-018-U02'] = 'Prosa deskriptif';
-  TOPIK['M-018-U03'] = ['Tekstur', 'स्पर्श', '', [
+  TOPIK['M-018-U03'] = ['Permukaan', 'स्पर्श', '', [
     ['Apa itu tekstur?', 'Sifat permukaan suatu benda yang dirasakan, seperti kasar, halus, atau licin.'],
-    ['Bagaimana dirasakan?', 'Lewat peraba dan bisa tampak pada gambar.'],
-    ['Apa perannya dalam seni?', 'Memberi kedalaman visual dan rasa.'],
+    ['Bagaimana dirasakan?', 'Lewat peraba dan penglihatan, karena ciri permukaan seperti kehalusan dan tekstur dapat diamati dengan keduanya.'],
+    ['Apa itu permukaan?', 'Lapisan terluar suatu benda, bagian yang pertama diamati dan pertama bersentuhan dengan benda lain.'],
     ['Apa itu puisi imajis?', 'Puisi yang mengandalkan citraan indra yang tajam.'],
     ['Bagaimana menulis puisi imajis tentang tekstur?', 'Mulailah dengan memilih satu citra dan menggambarkannya apa adanya. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-018-U03'] = 'Puisi imajis';
@@ -1106,10 +1106,10 @@
     ['Apa itu studi karakter?', 'Tulisan yang menelaah watak seseorang atau tokoh secara mendalam.'],
     ['Bagaimana menulis studi karakter tentang watak?', 'Mulailah dengan memperlihatkan watak lewat tindakan, ucapan, dan kebiasaan kecil. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-018-U07'] = 'Studi karakter';
-  TOPIK['M-018-U08'] = ['Keadaan', 'अवस्था', '', [
+  TOPIK['M-018-U08'] = ['Wujud materi', 'अवस्था', '', [
     ['Apa itu keadaan?', 'Situasi atau kondisi sesuatu pada saat tertentu.'],
-    ['Contohnya?', 'Keadaan benda (padat, cair, gas), keadaan darurat, atau keadaan batin.'],
-    ['Mengapa dilukiskan dalam prosa deskriptif?', 'Karena memberi gambaran suasana kepada pembaca.'],
+    ['Contohnya?', 'Keadaan benda (padat, cair, gas) dan keadaan darurat.'],
+    ['Apa bedanya padat, cair, dan gas?', 'Padat mempertahankan bentuk dan volume, cair mempertahankan volume tetapi mengikuti bentuk wadah, gas mengisi seluruh ruang yang tersedia.'],
     ['Apa itu prosa deskriptif?', 'Prosa yang melukiskan ciri sesuatu secara rinci.'],
     ['Bagaimana menulis prosa deskriptif tentang keadaan?', 'Mulailah dengan menggambarkan dengan kata kerja dan benda nyata, bukan kata sifat yang umum. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-018-U08'] = 'Prosa deskriptif';
@@ -1127,10 +1127,10 @@
     ['Apa itu esai analitis?', 'Esai yang menguraikan dan membandingkan dengan nalar runtut.'],
     ['Bagaimana menulis esai analitis tentang kesamaan?', 'Mulailah dengan menyusun pembanding dan kesimpulan yang jelas. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-019-U02'] = 'Esai analitis';
-  TOPIK['M-019-U03'] = ['Perbedaan', 'भेद', '', [
+  TOPIK['M-019-U03'] = ['Perbandingan', 'भेद', '', [
     ['Apa itu perbedaan?', 'Keadaan yang tidak sama antara dua hal.'],
     ['Apakah perbedaan buruk?', 'Tidak selalu; ia dapat memperkaya.'],
-    ['Bagaimana menganalisisnya?', 'Dengan membandingkan ciri dan menyimpulkan.'],
+    ['Bagaimana menganalisisnya?', 'Dengan membandingkan: menentukan ciri yang relevan, lalu melihat mana yang serupa, mana yang berbeda, dan sejauh mana bedanya.'],
     ['Apa itu esai analitis?', 'Esai yang menguraikan dan membandingkan dengan nalar runtut.'],
     ['Bagaimana menulis esai analitis tentang perbedaan?', 'Mulailah dengan menyusun pembanding dan kesimpulan yang jelas. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-019-U03'] = 'Esai analitis';
@@ -1141,10 +1141,10 @@
     ['Apa itu kisah detektif?', 'Cerita yang berpusat pada pemecahan misteri lewat petunjuk dan penalaran.'],
     ['Bagaimana menulis kisah detektif tentang kausalitas?', 'Mulailah dengan menyebar petunjuk dan membiarkan pembaca ikut menalar. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-019-U04'] = 'Kisah detektif';
-  TOPIK['M-019-U05'] = ['Ketergantungan', 'आश्रय', '', [
-    ['Apa itu ketergantungan?', 'Keadaan bergantung pada sesuatu atau seseorang.'],
-    ['Apa contoh dalam alam?', 'Dalam ekosistem, makhluk hidup saling bergantung lewat rantai makanan.'],
-    ['Apakah selalu buruk?', 'Tidak, kerja sama saling menguntungkan juga bentuk ketergantungan.'],
+  TOPIK['M-019-U05'] = ['Simbiosis', 'आश्रय', '', [
+    ['Apa itu ketergantungan?', 'Keadaan bergantung pada sesuatu atau seseorang. Dalam ekologi, bentuknya berupa simbiosis, yaitu hubungan dekat jangka panjang antara dua organisme.'],
+    ['Apa contoh dalam alam?', 'Simbiosis, seperti mutualisme, komensalisme, dan parasitisme. Rantai makanan juga menghubungkan makhluk hidup lewat perpindahan energi.'],
+    ['Apakah selalu buruk?', 'Tidak. Mutualisme saling menguntungkan, sedangkan ketergantungan obligat berarti satu atau kedua pihak tak bisa bertahan hidup tanpa yang lain.'],
     ['Apa itu esai ekologi?', 'Esai tentang keterkaitan makhluk hidup dan lingkungannya.'],
     ['Bagaimana menulis esai ekologi tentang ketergantungan?', 'Mulailah dengan menjelaskan keterkaitan dengan contoh nyata. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-019-U05'] = 'Esai ekologi';
@@ -1155,16 +1155,16 @@
     ['Apa itu esai ekologi?', 'Esai tentang keterkaitan makhluk hidup dan lingkungannya.'],
     ['Bagaimana menulis esai ekologi tentang mereologi?', 'Mulailah dengan menjelaskan keterkaitan dengan contoh nyata. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-019-U06'] = 'Esai ekologi';
-  TOPIK['M-019-U07'] = ['Asal usul', 'उत्पत्ति', '', [
+  TOPIK['M-019-U07'] = ['Legenda', 'उत्पत्ति', '', [
     ['Apa itu asal usul?', 'Bagaimana sesuatu bermula atau berasal.'],
-    ['Mengapa dicari?', 'Untuk memahami sejarah dan identitas.'],
-    ['Mengapa dikisahkan dalam legenda?', 'Cerita asal memberi penjelasan penuh makna tentang nama atau tempat.'],
+    ['Mengapa dicari?', 'Untuk memahami sejarah dan identitas. Mitos penciptaan, misalnya, berupaya menjelaskan asal sesuatu.'],
+    ['Mengapa dikisahkan dalam legenda?', 'Legenda adalah cerita rakyat yang dipercaya penutur dan pendengarnya sebagai kisah nyata, sehingga memberi penjelasan penuh makna tentang nama atau tempat.'],
     ['Apa itu legenda asal-usul?', 'Cerita rakyat yang menjelaskan asal sebuah nama, tempat, atau benda.'],
     ['Bagaimana menulis legenda asal-usul tentang asal usul?', 'Mulailah dengan mengajukan pertanyaan tentang asal, lalu jawab lewat kisah yang membekas. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-019-U07'] = 'Legenda asal-usul';
-  TOPIK['M-019-U08'] = ['Proporsi', 'प्रमाण', '', [
-    ['Apa itu proporsi?', 'Hubungan kesetaraan antara dua rasio.'],
-    ['Apa contohnya?', 'Skala peta atau campuran bahan.'],
+  TOPIK['M-019-U08'] = ['Kesebandingan (matematika)', 'प्रमाण', '', [
+    ['Apa itu proporsi?', 'Pernyataan kesamaan dua rasio, ditulis A:B = C:D.'],
+    ['Apa itu kesebandingan?', 'Dua variabel sebanding jika terkait lewat perkalian dengan sebuah konstanta, yang disebut tetapan proporsionalitas.'],
     ['Apa gunanya?', 'Menyelesaikan masalah perbandingan.'],
     ['Apa itu esai analitis?', 'Esai yang menguraikan dan membandingkan dengan nalar runtut.'],
     ['Bagaimana menulis esai analitis tentang proporsi?', 'Mulailah dengan menyusun pembanding dan kesimpulan yang jelas. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
