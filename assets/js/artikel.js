@@ -1247,11 +1247,166 @@
     ['Bagaimana menulis esai filsafat tentang filsafat?', 'Mulailah dengan merumuskan pertanyaan, menimbang jawaban, lalu menyimpulkan. Kaitkan dengan fakta dari artikel di atas supaya tulisannya akurat dan tidak mengada-ada.']]];
   GENRE['M-020-U10'] = 'Esai filsafat';
 
-  // Karya sesuai genre. Isi HANYA dengan karya milikmu sendiri, berlisensi bebas,
-  // atau yang sudah menjadi domain publik. Contoh:
-  // 'M-001-U01': { judul: '...', pengarang: '...', teks: `baris pertama
-  // baris kedua` }
-  var KARYA = {};
+  var KARYA = {
+    'M-001': {
+      judul: 'Rumah Tanpa Dinding',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Gunung tidak pernah bertanya siapa aku,
+            sungai tak meminta nama.
+            Aku pulang ke rimbun dan batu,
+            dan diterima sebagai sesama.`
+          },
+    'M-002': {
+      judul: 'Yang Bernapas',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Di sehelai daun, di setetes rawa,
+            ada yang makan, tumbuh, dan berbiak.
+            Sekecil apa pun ia bergerak,
+            hidup sedang bekerja di sana.`
+          },
+    'M-003': {
+      judul: 'Peta di Dalam Kulit',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Jantung mengetuk tanpa disuruh,
+            tulang berdiri tanpa mengeluh.
+            Kubawa tubuh ke mana-mana,
+            jarang kuucapkan terima kasih padanya.`
+          },
+    'M-004': {
+      judul: 'Pasar di Kepala',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Gagasan datang menawar harga,
+            ingatan membuka lapak lama.
+            Aku berjalan di antara riuhnya,
+            memilih satu yang patut dibawa.`
+          },
+    'M-005': {
+      judul: 'Tamu',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Marah mengetuk keras-keras,
+            sedih masuk tanpa suara.
+            Kusilakan semua duduk sebentar,
+            tak satu pun kuserahi kunci rumah.`
+          },
+    'M-006': {
+      judul: 'Jembatan Bambu',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Ketika jembatan desa roboh, tak seorang pun sanggup membangunnya sendirian.
+            Pak Darma membawa bambu, Bu Sari menanak nasi, anak-anak mengantar air.
+            Tiga hari kemudian jembatan berdiri lagi, dan semua menyebutnya "jembatan kita".`
+          },
+    'M-007': {
+      judul: 'Meja Makan',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Kursi Ayah berderit,
+            sendok Adik jatuh lagi,
+            Ibu tertawa dari dapur.
+            Kelak bunyi-bunyi ini yang kucari.`
+          },
+    'M-008': {
+      judul: 'Siapa di Cermin',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Aku anak dari sebuah kampung,
+            penutur bahasa ibuku,
+            juga mimpi yang belum bernama.
+            Cermin hanya tahu sebagian.`
+          },
+    'M-009': {
+      judul: 'Dua Lampu',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Di seberang jalan orang berdoa dengan caranya,
+            di rumah ini kami dengan cara kami.
+            Malam tidak bertengkar
+            karena ada dua lampu menyala.`
+          },
+    'M-010': {
+      judul: 'Sumur',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Makin dalam kutimba,
+            makin kutahu dalamnya sumur.
+            Seember air di tanganku,
+            selebihnya masih tanya.`
+          },
+    'M-011': {
+      judul: 'Tenun Nenek',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Benang merah dari cerita lama,
+            benang hitam dari musim sukar.
+            Nenek menenun tanpa terburu,
+            aku belajar memegang ujungnya.`
+          },
+    'M-012': {
+      judul: 'Kata Pertama',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Sebelum pandai membaca dunia,
+            aku memanggil: "Ibu."
+            Satu kata kecil,
+            dan seseorang datang.`
+          },
+    'M-013': {
+      judul: 'Jam Dinding',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Detiknya tidak berlari,
+            tidak juga menunggu.
+            Aku yang kadang tertinggal
+            di hari yang sudah lewat.`
+          },
+    'M-014': {
+      judul: 'Garis di Peta',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Jariku menyeberang laut dalam sekejap,
+            mendaki gunung tanpa lelah.
+            Baru ketika kakiku berangkat,
+            kutahu jauh itu punya bau tanah.`
+          },
+    'M-015': {
+      judul: 'Cangkir Retak',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Ia tanah yang dibakar,
+            berat di telapak, hangat di bibir.
+            Retaknya tipis,
+            menyimpan seribu pagi.`
+          },
+    'M-016': {
+      judul: 'Jejak',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Kata bisa rapi disusun,
+            langkah lebih jujur bercerita.
+            Di tanah basah belakang rumah
+            tertulis ke mana aku pergi.`
+          },
+    'M-017': {
+      judul: 'Menghitung Bintang',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`"Sudah berapa?" tanya Ayah.
+            "Seratus," jawab Nara, lalu menguap.
+            "Masih ada lagi?"
+            "Masih. Angkanya juga tidak habis-habis, Yah."`
+          },
+    'M-018': {
+      judul: 'Dua Bersaudara',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Raka bicara sebelum berpikir, Rani berpikir lama sebelum bicara.
+            Saat kucing mereka hilang, Raka berkeliling memanggil, Rani menelusuri jejaknya.
+            Kucing itu ditemukan sebelum magrib, oleh mereka berdua.`
+          },
+    'M-019': {
+      judul: 'Rantai Pagi',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`Ayam berkokok, Ibu terjaga,
+            api dinyalakan, air mendidih.
+            Tetapi matahari terbit
+            bukan karena ayam memanggilnya.`
+          },
+    'M-020': {
+      judul: 'Pertanyaan Murid',
+      pengarang: 'Contoh buatan Claude (AI)',
+      teks:`"Guru, apa jawaban hidup ini?"
+            Sang guru menuang teh, lalu bertanya,
+            "Mengapa kau ingin tahu?"
+            Murid itu diam, dan pelajaran dimulai.`
+          },
+        };
 
   var SIMPAN = 'artikel-wiki'; // tidak ikut terhapus saat versi sw.js dinaikkan
   var LEWATI = /^(referensi|pranala luar|lihat (pula|juga)|daftar pustaka|catatan( kaki)?|bacaan lanjutan|rujukan|sumber)$/i;
